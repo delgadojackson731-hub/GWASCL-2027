@@ -9,67 +9,17 @@
     "password": "Rake/CBF",
     "description": "Rip Zod and Aquatic, May you rest easy with our holy father in heaven",
     "records": [
-     
-                               
-                                {
-    "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
-    "link": "https://www.youtube.com/watch?v=2HRF-cuskyo",
-    "hz": "CBF",
-    "percent": 100 
-                            },
-                                        {
-    "user": "AstroGuy",
-    "link": "https://www.youtube.com/watch?v=2HRF-cuskyo",
-    "hz": "CBF",
-    "percent": 100 
-                            },
-                                                {
-    "user": "Squeeg",
-    "link": "https://www.youtube.com/watch?v=bDmnydKyFHI",
-    "hz": "CBF",
-    "percent": 100 
-                            },
-                                                        {
-    "user": "evnado",
-    "link": "https://www.youtube.com/watch?v=3PJj3Dso4rc",
-    "hz": "CBF",
-    "percent": 100 
-                            },
-                                                               {
-    "user": "Radiant",
-    "link": "https://www.youtube.com/watch?v=3PJj3Dso4rc",
-    "hz": "CBF",
-    "percent": 100 
-                            },
-                                                {
-    "user": "jsgoofy",
-    "link": "https://www.youtube.com/watch?v=yXaPRs5w5EM",
-    "hz": "CBF",
-    "percent": 100 
-                            },
-                                        {
-            "user": "JustAnUnknown",
-            "link": "https://discord.com/channels/1519388997963743354/1519388999528087604/1564053362322702377",
-            "hz": 240,
-            "percent": 100
-        },
-           {
-            "user": "SmellY",
-            "link": "https://medal.tv/games/geometry-dash/clips/nNTtdNtBeotpEyRBq?invite=cr-MSw1cDAsNjI2Nzg2OTk",
-            "hz": 240,
-            "percent": 100
-        },
-                                {
-        "user": "Copsstartkissingmyhotmouth",
-        "link": "https://youtube.com/live/myGaX6AuPu8",
-            "hz": 240,
-            "percent": 100
-        },
-        {
-            "user": "CashMonkey78",
-            "link": "https://www.youtube.com/watch?v=cQ1LUzf6wc0",
-            "hz": 240,
-            "percent": 100
-        }
+{
+"user": "JustAnUnknown",
+"link": "https://discord.com/channels/1519388997963743354/1519388999528087604/1564053362322702377",
+"hz": 240,
+"percent": 100
+},
+{
+"user": "Copsstartkissingmyhotmouth",
+"link": "https://youtube.com/live/myGaX6AuPu8",
+"hz": 240,
+"percent": 100
+}
     ]
     }
