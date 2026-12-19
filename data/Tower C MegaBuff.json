@@ -8,35 +8,11 @@
     "percentToQualify": 100,
     "password": "Rake/CBF",
     "records": [
-                                                                                                                                                       {
-            "user": "Squeeg",
-            "link": "https://youtube.com/live/rRlLYRhQJeI",
-            "hz": 240,
-            "percent": 100
-        },
-                                                                                                                                                       {
-            "user": "evnado",
-            "link": "https://youtu.be/KGFfE6p6Vx4",
-            "hz": 240,
-            "percent": 100
-        },
-         {
-            "user": "Radiant",
-            "link": "https://youtu.be/KGFfE6p6Vx4",
-            "hz": 240,
-            "percent": 100
-        },
-         {
-            "user": "SmellY",
-            "link": "https://medal.tv/games/geometry-dash/clips/o00wjJmKJGD9JP1iX?invite=cr-MSxoQVYsNjI2Nzg2OTk5",
-            "hz": 240,
-            "percent": 100
-        },
-        {
+{
 "user": "Delgado_Yeet_404",
 "link": "https://youtu.be/IJQpXkPaVo8",
 "hz": 240,
 "percent": 100
 }
-    ]
+]
 }
