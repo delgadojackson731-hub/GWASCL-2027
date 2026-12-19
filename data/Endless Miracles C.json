@@ -1,6 +1,6 @@
 {
     "id": 150004127,
-    "name": "Endless Miracles C",
+    "name": "Delgado_Yeet_404",
     "author": "Squeeg",
     "creators": ["Squeeg"],
     "verifier": "Squeeg",
@@ -8,35 +8,11 @@
     "percentToQualify": 100,
     "password": "Rake/CBF",
     "records": [
-                                                               {
-            "user": "evnado",
-            "link": "https://youtu.be/hLAb2d-ECjE",
-            "hz": 240,
-            "percent": 100
-        },
-                                {
-            "user": "JustAnUnknown",
-            "link": "https://discord.com/channels/1519388997963743354/1519388999528087604/1564053362322702377",
-            "hz": 240,
-            "percent": 100
-        },
-                               {
-            "user": "SmellY",
-            "link": "https://medal.tv/games/geometry-dash/clips/o0ppOIISQKp3ELEsH?invite=cr-MSxXeXUsNjI2Nzg2OTk5",
-            "hz": 240,
-            "percent": 100
-        },
-        {
+{
 "user": "Delgado_Yeet_404",
 "link": "https://youtu.be/IJQpXkPaVo8",
 "hz": 240,
 "percent": 100
-},
-{
-"user": "Cashmonkey78",
-"link": "https://medal.tv/games/geometry-dash/clips/o3jsu75LwMg8d8vl2?invite=cr-MSwyNjUsMTAyMzE5NDEyNg",
-"hz": "CBF",
-"percent": 100
 }
-    ]
+]
 }
