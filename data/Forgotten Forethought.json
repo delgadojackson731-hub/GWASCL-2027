@@ -8,47 +8,11 @@
     "percentToQualify": 100,
     "password": "Rake/CBF",
     "records": [
-                    {
-    "user": "jsgoofy",
-    "link": "https://www.youtube.com/watch?v=LF2fVGGLsRU",
-    "hz": 240,
-    "percent": 100
-    },
-                        {
-    "user": "Radiant",
-    "link": "https://youtube.com/shorts/D9DWKu_16S4",
-    "hz": "CBF",
-    "percent": 100
-    },
-                                                                                                                                                               {
-            "user": "Squeeg",
-            "link": "www.youtube.com/watch?v=3Gn3qWygPVY",
-            "hz": 240,
-            "percent": 100
-        },
-                                                                                                                                                               {
-            "user": "evnado",
-            "link": "https://youtu.be/2fJzU1V8mlo",
-            "hz": 240,
-            "percent": 100
-        },
-                                {
-        "user": "Copsstartkissingmyhotmouth",
-        "link": "https://youtube.com/live/myGaX6AuPu8",
-            "hz": 240,
-            "percent": 100
-        },
-                                 {
-        "user": "SmellY",
-        "link": "https://medal.tv/games/geometry-dash/clips/o0iitjrwCtSMPWIHY?invite=cr-MSxzQTIsNjI2Nzg2OTk5",
-            "hz": 240,
-            "percent": 100
-        },
-        {
-        "user": "CashMonkey78",
-        "link": "https://www.youtube.com/watch?v=cQ1LUzf6wc0",
-            "hz": 240,
-            "percent": 100
-        }
-    ]
+{
+"user": "Copsstartkissingmyhotmouth",
+"link": "https://youtube.com/live/myGaX6AuPu8",
+"hz": 240,
+"percent": 100
+}
+]
 }
