@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Lip Spam/60FPS",
     "records": [
+               {
+            "user": "404yd",
+            "link": "https://discord.com/channels/1583691760302039195/1583943439278547105/1583943439278547105",
+            "hz": 60,
+            "percent": 100
+        }
     ]
 }
