@@ -1,18 +1,12 @@
 {
     "id": 150004127,
-    "name": "Delgado_Yeet_404",
+    "name": "Endless Miracles C",
     "author": "Squeeg",
     "creators": ["Squeeg"],
-    "verifier": "Squeeg",
-    "verification": "https://www.youtube.com/watch?v=-pojWk2yCAk",
+    "verifier": "Delgado_Yeet_404",
+    "verification": "https://youtu.be/IJQpXkPaVo8",
     "percentToQualify": 100,
     "password": "Rake/CBF",
     "records": [
-{
-"user": "Delgado_Yeet_404",
-"link": "https://youtu.be/IJQpXkPaVo8",
-"hz": 240,
-"percent": 100
-}
 ]
 }
