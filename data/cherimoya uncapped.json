@@ -1,30 +1,12 @@
 {
     "id": 95485198,
     "name": "Cherimoya (UNCAPPED)",
-    "author": "MM9000",
+    "author": "randomperson_360",
     "creators": [],
     "verifier": "AstroGuy", 
-    "verification": "https://www.youtube.com/watch?v=0BM7R6D0ZUw",
+    "verification": "https://medal.tv/games/geometry-dash/clips/nHS0vCrxigHyaJcY4?invite=cr-MSxoclgsNzUzNDY4Mjcz",
     "percentToQualify": 100,
     "password": "Altjitter/CBF",
     "records": [
-                        {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=0BM7R6D0ZUw",
-            "percent": 100,
-            "hz": 240
-        },
-                                {
-            "user": "CoffeeChips",
-            "link": "https://drive.google.com/file/d/1z7aTbg4OD6VifIxHEkQMa4CTbUYk311P/view?usp=sharing",
-            "percent": 100,
-            "hz": 240
-        },
-                                    {
-            "user": "randomperson_360",
-            "link": "https://medal.tv/games/geometry-dash/clips/nHS0vCrxigHyaJcY4?invite=cr-MSxoclgsNzUzNDY4Mjcz",
-            "percent": 100,
-            "hz": 240
-        }
     ]
 }
