@@ -8,23 +8,5 @@
     "percentToQualify": "100",
     "password": "Jitter/45FPS",
     "records": [
-        {
-        "user": "Squeeg",
-        "link": "https://youtu.be/_5GNYa_v6qE?si=jjALSesA8OHELiAR",
-        "hz":45,
-        "percent": 100
-        },
-          {
-        "user": "Radiant",
-        "link": "https://youtu.be/_5GNYa_v6qE?si=jjALSesA8OHELiAR",
-        "hz":45,
-        "percent": 100
-        },
-                {
-        "user": "wSellout",
-        "link": "",
-        "hz":45,
-        "percent": 100
-        }
     ]
 }
