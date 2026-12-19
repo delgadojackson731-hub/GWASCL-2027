@@ -26,23 +26,11 @@
             "hz": 60,
             "percent": 100
          },
-                                        {
-            "user": "AstroGuy",
-            "link": "",
-            "hz": "60",
-            "percent": 100
-        },
                 {
             "user": "Noicy",
             "link": "https://www.youtube.com/watch?v=3BeuEICzaVQ",
             "percent": 100,
             "hz": 60
-        },
-                {
-        "user": "Squeeg",
-        "link": "https://www.youtube.com/watch?v=3WsalySUsyE",
-        "hz": "60",
-        "percent": 100
         }
     ]
 }
