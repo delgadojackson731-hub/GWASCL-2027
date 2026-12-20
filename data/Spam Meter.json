@@ -8,7 +8,7 @@
     "percentToQualify": "100",
     "password": "Alternating/Jitter/CBF",
     "records": [
-                 {
+        {
             "user": "Delgado_Yeet_404",
             "link": "https://youtu.be/_RO7iahLYcg",
             "hz": "CBF",
@@ -25,7 +25,6 @@
             "link": "https://youtu.be/krxcz1yjjJk?si=TtrQHEVCD971MaLU",
             "percent": 100,
             "hz": "60"
-        
         },
         {
             "user": "G1rcy",
@@ -36,12 +35,6 @@
         {
             "user": "SmellY",
             "link": "https://youtu.be/SNV1NBr44zo",
-            "hz": "120",
-            "percent": 100
-        },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/ttV96RgVk8I",
             "hz": "120",
             "percent": 100
         }

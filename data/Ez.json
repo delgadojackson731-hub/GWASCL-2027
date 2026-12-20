@@ -8,7 +8,7 @@
     "percentToQualify": "100",
     "password": "alternating/60fps",
     "records": [
-                {
+        {
             "user": "Cyber<3<3",
             "link": "https://medal.tv/games/geometry-dash/clips/moUeZDEWxpJ76oePy?invite=cr-MSwxZ0ssMjY2OTY3NjY0&v=5",
             "percent": 100,
@@ -45,22 +45,16 @@
             "percent": 100
         },
         {
-        "user": "AstroGuy",
-            "link": "https://youtu.be/aa2H7fjZ0Zs?si=RoOtcdJjxolKeUjE",
-            "hz": 60,
-            "percent": 100
-    },
-        {
-        "user": "TheBridgerMC",
+            "user": "TheBridgerMC",
             "link": "https://youtu.be/aa2H7fjZ0Zs?si=RoOtcdJjxolKeUjE",
             "hz": 60,
             "percent": 100
         },
-                                              {    
+        {
             "user": "BILLYBOBERTSONTHE3RD",
             "link": "https://www.youtube.com/watch?v=TsuC_77nnSc",
             "hz": "60",
             "percent": 100
-                        }
+        }
     ]
 }

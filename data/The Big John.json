@@ -3,25 +3,18 @@
     "name": "The Big John",
     "author": "ShayPlaz",
     "creators": [],
-    "verifier": "ShayPlaz", 
+    "verifier": "ShayPlaz",
     "verification": "https://www.youtube.com/watch?v=8uQKl6p26vQ",
     "percentToQualify": 100,
     "password": "Rake/CBF/No RT",
     "records": [
-
-                        {    
+        {
             "user": "zod",
             "link": "https://www.youtube.com/@Aquatic-SGD",
             "hz": "240",
             "percent": 100
-                        },    
-                            {    
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/@Aquatic-SGD",
-            "hz": "240",
-            "percent": 100
-                        },
-                                               {
+        },
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,
@@ -33,5 +26,5 @@
             "hz": "CBF",
             "percent": 100
         }
-                            ]
+    ]
 }

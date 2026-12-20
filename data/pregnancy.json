@@ -2,7 +2,9 @@
     "id": 116695029,
     "name": "pregnancy",
     "author": "aelzfr",
-    "creators": ["aelzfr"],
+    "creators": [
+        "aelzfr"
+    ],
     "verifier": "aelzfr",
     "verification": "https://www.youtube.com/watch?v=xQNdAEod96Q",
     "percentToQualify": 100,
@@ -13,13 +15,6 @@
             "link": "https://www.youtube.com/watch?v=xQNdAEod96Q",
             "percent": 100,
             "hz": "CBF"
-        },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/2JxxeYjEKcA",
-            "hz": 240,
-            "percent": 100
         }
-        
     ]
 }

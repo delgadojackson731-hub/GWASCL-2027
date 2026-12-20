@@ -7,11 +7,5 @@
     "verification": "https://youtu.be/DFWAJAhGpk8",
     "percentToQualify": 100,
     "password": "Ludwig/Altjitter/CBF",
-    "records": [{
-                "user": "AstroGuy",
-            "link": "https://www.youtube.com/live/HaPEy-48-eE",
-            "hz": 240,
-            "percent": 100
-     }
-    ]
+    "records": []
 }

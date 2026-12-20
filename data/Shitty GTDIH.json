@@ -2,7 +2,9 @@
     "id": 136379064,
     "name": "Shitty GoToDefault In Hell",
     "author": "Russian Guy",
-    "creators": ["Russian Guy"],
+    "creators": [
+        "Russian Guy"
+    ],
     "verifier": "Russian Guy",
     "verification": "https://youtu.be/EE14Y2nSEGo?si=vr9kAYjvSqWEslKu",
     "percentToQualify": 100,
@@ -13,7 +15,6 @@
             "link": "https://youtu.be/YNCg4a8SIFs?si=NJCMyuaeLKrOmECN",
             "percent": 100,
             "hz": 240
-      
         },
         {
             "user": "G1rcy",
@@ -28,34 +29,28 @@
             "percent": 100
         },
         {
-        "user": "AstroGuy",
-            "link": "https://youtu.be/aa2H7fjZ0Zs?si=RoOtcdJjxolKeUjE",
-            "hz": 240,
-            "percent": 100
-     },
-        {
             "user": "shafikdabest",
             "link": "https://www.youtube.com/watch?v=8uldk6FuZTc",
             "hz": 240,
             "percent": 100
-       },
+        },
         {
-        "user": "Blessed",
+            "user": "Blessed",
             "link": "https://discord.com/channels/1420111313220403444/1491823933605806210/threads/1498723101960179804",
             "hz": 240,
             "percent": 100
         },
-                                      {
+        {
             "user": "CyanZone",
             "link": "https://www.youtube.com/watch?v=E0ogH6s7IAM",
             "hz": "CBF",
             "percent": 100
-                },
-                                      {
+        },
+        {
             "user": "zeorixgd",
             "link": "https://www.youtube.com/watch?v=E0ogH6s7IAM",
             "hz": "CBF",
             "percent": 100
-                                      }
+        }
     ]
 }

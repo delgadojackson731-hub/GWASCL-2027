@@ -2,30 +2,26 @@
     "id": 131616571,
     "name": "The Deep Dark Infinity",
     "author": "Squeeg",
-    "creators": ["Squeeg, SomeDudeV3, Realtoreeeeee, idk__Numb, Delgado_Yeet_404, Hypersonic_time"],
+    "creators": [
+        "Squeeg, SomeDudeV3, Realtoreeeeee, idk__Numb, Delgado_Yeet_404, Hypersonic_time"
+    ],
     "verifier": "Squeeg",
     "verification": "https://www.youtube.com/watch?v=ADjZwPVS8KQ",
     "percentToQualify": "100",
     "password": "Rake/CBF/No RT",
     "description": "Top 1 FINAL HARDEST DEMON? 100K ATTEMPTS",
     "records": [
-                                   {
-   "user": "G1rcy",
-   "link": "https://www.youtube.com/watch?v=0scKDR0n6aU&t=1307s",
-   "hz": 240,
-   "percent": 100
-    },
-   {
-   "user": "Delgado_Yeet_404",
-   "link": "https://youtu.be/fp_YKEHRA4k?si=OJwwyG0tcW5UTou6",
-   "hz": 240,
-   "percent": 100
-    },
-                   {
-   "user": "AstroGuy",
-   "link": "https://www.youtube.com/watch?v=KlwSR6ElLrs",
-   "hz": 240,
-   "percent": 100
-    }
+        {
+            "user": "G1rcy",
+            "link": "https://www.youtube.com/watch?v=0scKDR0n6aU&t=1307s",
+            "hz": 240,
+            "percent": 100
+        },
+        {
+            "user": "Delgado_Yeet_404",
+            "link": "https://youtu.be/fp_YKEHRA4k?si=OJwwyG0tcW5UTou6",
+            "hz": 240,
+            "percent": 100
+        }
     ]
 }

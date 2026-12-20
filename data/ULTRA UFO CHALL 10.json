@@ -2,8 +2,10 @@
     "id": 131661451,
     "name": "ULTRA UFO CHALL 10",
     "author": "Xed",
-    "creators": ["Xed"],
-    "verifier": "Xed", 
+    "creators": [
+        "Xed"
+    ],
+    "verifier": "Xed",
     "verification": "https://www.youtube.com/watch?v=HQqnd6KCer0",
     "percentToQualify": 100,
     "password": "Altjitter/Ludwig/CBF",
@@ -20,20 +22,18 @@
             "percent": 100,
             "hz": 240
         },
-        
         {
             "user": "F1erzza",
             "link": "https://youtu.be/DGUedt9m_Ns?si=hf9OqGMLhq_vdnpC",
             "percent": 100,
             "hz": 240
         },
-                                {
-        "user": "zher14",
-        "link": "https://youtu.be/3HfYgZDE3_8?si=32xAd7NQwIKQSe_g",
-        "hz": "CBF",
-        "percent": 100
+        {
+            "user": "zher14",
+            "link": "https://youtu.be/3HfYgZDE3_8?si=32xAd7NQwIKQSe_g",
+            "hz": "CBF",
+            "percent": 100
         },
-        
         {
             "user": "G1rcy",
             "link": "https://youtu.be/_tbU-M-ko70?si=4W8fCyM1l035NyHo",
@@ -47,15 +47,10 @@
             "percent": 100
         },
         {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/g48iFZ4M9mA",
-            "hz": 360,
-            "percent": 100
-        },
-        {
             "user": "AngoPR",
-      "link": "https://youtu.be/-w4xpYLfHIs?si=OR11QmJGw_Rr22Th",
-      "hz": "CBF",
-      "percent": 100
-        }]
+            "link": "https://youtu.be/-w4xpYLfHIs?si=OR11QmJGw_Rr22Th",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
 }

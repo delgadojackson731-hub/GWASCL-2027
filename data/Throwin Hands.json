@@ -19,19 +19,12 @@
             "link": "https://www.youtube.com/watch?v=VyPal1zuB5c",
             "hz": 60,
             "percent": 100
-         },
-                                                                        {
+        },
+        {
             "user": "randomperson_360",
             "link": "",
             "hz": "60",
             "percent": 100
-         },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
-            "hz": 60,
-            "percent": 100
-       
         }
     ]
 }

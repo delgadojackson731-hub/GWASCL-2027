@@ -7,25 +7,20 @@
     "verification": "https://youtu.be/nc9Ca3_ePQk?si=1RowHP-COkFjGVUG",
     "percentToQualify": "100",
     "password": "Altjitter/Ludwig/CBF",
-    "records": [{
-            "user": "ShayPlaz",
-            "link": "https://youtu.be/wRIC2w7Z4Ks?si=Efj0tZhTGs8_1ZUV",
-            "percent": 100,
-            "hz": 60
+    "records": [
+        {
+            "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
+            "link": "https://www.youtube.com/watch?v=KGpCJGg6lnU",
+            "hz": "CBF",
+            "percent": 100
         },
-                                        {
-        "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
-        "link": "https://www.youtube.com/watch?v=KGpCJGg6lnU",
-        "hz": "CBF",
-        "percent": 100
-         },
-                                        {
-        "user": "Carter Traywick",
-        "link": "https://www.youtube.com/watch?v=KGpCJGg6lnU",
-        "hz": "CBF",
-        "percent": 100
-                                        },
-                                                                                                                                       {
+        {
+            "user": "Carter Traywick",
+            "link": "https://www.youtube.com/watch?v=KGpCJGg6lnU",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
             "user": "evnado",
             "link": "https://youtu.be/2Ju1A6uxp8s",
             "hz": 240,

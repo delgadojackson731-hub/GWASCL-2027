@@ -2,46 +2,43 @@
     "id": 142876082,
     "name": "Reminants",
     "author": "Delgado_Yeet_404",
-    "creators": ["Delgado_Yeet_404"],
+    "creators": [
+        "Delgado_Yeet_404"
+    ],
     "verifier": "Delgado_Yeet_404",
     "verification": "https://www.youtube.com/watch?v=fp_YKEHRA4k",
     "percentToQualify": 100,
     "password": "Rake/CBF/No RT",
-    "records": [{
+    "records": [
+        {
             "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
             "hz": "CBF",
             "link": "https://youtu.be/W-CHTXzAVQ0",
             "percent": 100
         },
-                                {
+        {
             "user": "Draggeye",
             "link": "https://www.youtube.com/watch?v=f5PbqK81VLo",
             "hz": 240,
             "percent": 100
         },
-                                               {
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,
             "percent": 100
         },
-         {
+        {
             "user": "Radiant",
             "hz": "CBF",
             "link": "https://youtu.be/W-CHTXzAVQ0",
             "percent": 100
         },
-                                {
-            "user": "AstroGuy",
-            "link": "",
-            "hz": "CBF",
-            "percent": 100
-        },
-         {
+        {
             "user": "SmellY",
             "hz": "240",
             "link": "https://medal.tv/games/geometry-dash/clips/o00syYiazTX7Mn2CN?invite=cr-MSx1N3MsNjI2Nzg2OTk5",
             "percent": 100
         }
-                                                        ]
+    ]
 }

@@ -3,17 +3,11 @@
     "name": "auto pad",
     "author": "zVixxqq",
     "creators": [],
-    "verifier": "liknod", 
+    "verifier": "liknod",
     "verification": "https://youtu.be/W2ByKS6SThw?si=cGvT7fJIexFhars0",
     "percentToQualify": 100,
     "password": "Altjitter/Ludwig/CBF",
     "records": [
-         {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",
-            "hz": "CBF",
-            "percent": 100
-        },
         {
             "user": "shafikdabest",
             "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",

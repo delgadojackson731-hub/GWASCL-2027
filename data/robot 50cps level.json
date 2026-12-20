@@ -2,7 +2,9 @@
     "id": 130122396,
     "name": "robot 50cps level",
     "author": "AngoPR",
-    "creators": ["AngoPR, SomeDudeV3"],
+    "creators": [
+        "AngoPR, SomeDudeV3"
+    ],
     "verifier": "AngoPR",
     "verification": "https://www.youtube.com/watch?v=WNfrBlSoABI",
     "percentToQualify": 100,
@@ -13,18 +15,6 @@
             "link": "https://youtu.be/_tbU-M-ko70?si=4W8fCyM1l035NyHo",
             "hz": 360,
             "percent": 100
-        },
-         {
-            "user": "ShayPlaz",
-            "link": "https://youtu.be/XzD0V9PKxMg?si=B8FyfwPJfi5AglDL",
-            "hz": 60,
-            "percent": 100
-                  },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/XzD0V9PKxMg?si=B8FyfwPJfi5AglDL",
-            "percent": 100,
-            "hz": 60
-         }
+        }
     ]
 }

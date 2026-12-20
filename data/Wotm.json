@@ -2,7 +2,9 @@
     "id": 127089408,
     "name": "Wrath of The Machine",
     "author": "Squeeg",
-    "creators": ["Squeeg"],
+    "creators": [
+        "Squeeg"
+    ],
     "verifier": "Squeeg",
     "verification": "https://www.youtube.com/watch?v=QgHt50ksyuo",
     "percentToQualify": 100,
@@ -20,7 +22,7 @@
             "percent": 100,
             "hz": 240
         },
-                {
+        {
             "user": "icyy",
             "link": "https://youtu.be/z0zN3UNcQN8",
             "percent": 100,
@@ -32,7 +34,7 @@
             "percent": 100,
             "hz": 240
         },
-                        {
+        {
             "user": "G1rcy",
             "link": "https://www.youtube.com/watch?v=52zt36vDtzU",
             "percent": 100,
@@ -44,37 +46,25 @@
             "percent": 100,
             "hz": "60"
         },
-                                    {    
+        {
             "user": "dewbbs",
             "link": "https://www.youtube.com/watch?v=zWLGtiQXtZI",
             "hz": "240",
             "percent": 100
-                },
+        },
         {
             "user": "SmellY",
             "link": "https://youtu.be/j9QLHq18qJM?si=DJZH-zimjTTx-6-G",
             "percent": 100,
             "hz": "60"
         },
-                {
-            "user": "Shayplaz",
-            "link": "https://www.youtube.com/watch?v=nSu7CTgPyl8&t=14s",
-            "percent": 100,
-            "hz": "CBF"
-       },
-                {
+        {
             "user": "shafikdabest",
             "link": "https://www.youtube.com/watch?v=nSu7CTgPyl8&t=14s",
             "percent": 100,
             "hz": "CBF"
-                              },    
-                            {    
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/@Aquatic-SGD",
-            "hz": "240",
-            "percent": 100
-                },
-                                        {
+        },
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,

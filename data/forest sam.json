@@ -21,16 +21,16 @@
             "percent": 100
         },
         {
-        "user": "loooookkk",
-        "link": "https://youtu.be/FR2SbfRIDlk?si=fTyUg7rwLd429CRN&t=318",
+            "user": "loooookkk",
+            "link": "https://youtu.be/FR2SbfRIDlk?si=fTyUg7rwLd429CRN&t=318",
             "hz": "CBF",
             "percent": 100
         },
         {
-        "user": "GMDMIRROR",
-        "link": "https://youtu.be/WCVdM7kH8-w?si=HZ6GSYO705fZwMkE",
-        "hz": "CBF",
-        "percent": 100
+            "user": "GMDMIRROR",
+            "link": "https://youtu.be/WCVdM7kH8-w?si=HZ6GSYO705fZwMkE",
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "LucaGMD",
@@ -69,26 +69,20 @@
             "percent": 100
         },
         {
-        "user": "2OO3",
-        "link": "https://youtu.be/F78DDX8bbYQ",
+            "user": "2OO3",
+            "link": "https://youtu.be/F78DDX8bbYQ",
             "hz": "CBF",
             "percent": 100
         },
-                         {
-        "user": "G1rcy",
-        "link": "https://www.youtube.com/watch?v=5nxH8XnqkrA",
-        "hz": "CBF",
-        "percent": 100
-        },
         {
-        "user": "AstroGuy",
-        "link": "https://www.youtube.com/watch?v=M8zfyTPHazI",
+            "user": "G1rcy",
+            "link": "https://www.youtube.com/watch?v=5nxH8XnqkrA",
             "hz": "CBF",
             "percent": 100
-                           },
+        },
         {
-        "user": "shafikdabest",
-        "link": "https://www.youtube.com/watch?v=M8zfyTPHazI",
+            "user": "shafikdabest",
+            "link": "https://www.youtube.com/watch?v=M8zfyTPHazI",
             "hz": "CBF",
             "percent": 100
         }

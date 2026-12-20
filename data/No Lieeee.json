@@ -3,28 +3,22 @@
     "name": "No Lieeee",
     "author": "itzgloosy",
     "creators": [],
-    "verifier": "IsntAdam", 
+    "verifier": "IsntAdam",
     "verification": "https://www.youtube.com/watch?v=b38GjMpi8uw",
     "percentToQualify": 100,
     "password": "Altjitter/Ludwig/CBF",
     "records": [
-    {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",
-            "hz": 240,
-            "percent": 100
-    },
         {
             "user": "TheBridgerMC",
             "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",
             "hz": 240,
             "percent": 100
-    },
+        },
         {
-        "user": "shafikdabest",
-        "link": "https://www.youtube.com/watch?v=M8zfyTPHazI",
+            "user": "shafikdabest",
+            "link": "https://www.youtube.com/watch?v=M8zfyTPHazI",
             "hz": "CBF",
             "percent": 100
-                }
+        }
     ]
 }

@@ -9,17 +9,11 @@
     "password": "Alternating/CBF",
     "records": [
         {
-        "user": "shafikdabest",
-        "link": "https://youtu.be/rpcZE8JBC8M?si=cxHevIkEyHnLNufV",
-        "hz": "uhhh probably cbf idk",
-        "percent": 100
-       },
-        {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=BqakIzuQqvw",
-            "hz": 240,
+            "user": "shafikdabest",
+            "link": "https://youtu.be/rpcZE8JBC8M?si=cxHevIkEyHnLNufV",
+            "hz": "uhhh probably cbf idk",
             "percent": 100
-       },
+        },
         {
             "user": "Blessed",
             "link": "https://discord.com/channels/1420111313220403444/1491823933605806210/threads/1498700603746943028",

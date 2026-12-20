@@ -1,32 +1,28 @@
 {
-    "id": 143452258 ,
+    "id": 143452258,
     "name": "The ultimate tink",
     "author": "Radiant",
-    "creators": ["Radiant"],
+    "creators": [
+        "Radiant"
+    ],
     "verifier": "Radiant",
     "verification": "https://youtu.be/etKP_rea7lQ?si=2kakcS6q-9FSGRUm",
     "percentToQualify": "100",
     "password": "Rake/CBF",
     "records": [
-    {
+        {
             "user": "CashMonkey78",
             "link": "https://youtu.be/7UuKz4JxzIs?si=IR_Bvzf0JWYod3BP",
             "hz": 360,
             "percent": 100
         },
-    {
-                "user": "AstroGuy",
-            "link": "https://youtu.be/V0Iw3vdV9is",
-            "hz": 240,
-            "percent": 100
-        },
-                                               {
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,
             "percent": 100
         },
-          {
+        {
             "user": "SmellY",
             "link": "https://medal.tv/games/geometry-dash/clips/nNSHqnfQoD_qep9hZ?invite=cr-MSxUNEksNjI2Nzg2OTk5",
             "hz": 240,

@@ -2,42 +2,37 @@
     "id": 126841396,
     "name": "1 second spam",
     "author": "Angopr",
-    "creators": ["Angopr,Nucleus"],
+    "creators": [
+        "Angopr,Nucleus"
+    ],
     "verifier": "AngoPR",
     "verification": "https://youtu.be/fWzScFcKZ_U?si=nFmoU8vQGSXJD7B-",
     "percentToQualify": "100",
     "password": "Alternating/60FPS",
-   "records": [
-        
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
-            "hz": 240,
-            "percent": 100
-        },
+    "records": [
         {
             "user": "smelly bandi",
             "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
             "hz": 240,
             "percent": 100
         },
-                      {
+        {
             "user": "BILLYBOBERTSONTHE3RD",
             "link": "https://www.youtube.com/watch?v=Ofjz1YtUhsc",
             "hz": 60,
             "percent": 100
-                     },
-                        {    
+        },
+        {
             "user": "zod",
             "link": "https://www.youtube.com/@Aquatic-SGD",
             "hz": "240",
             "percent": 100
-                       },
+        },
         {
             "user": "shafikdabest",
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g&t=1s&pp=ygUQSSB3YXMgZ29vZCBhdCBpdA%3D%3D",
             "hz": 240,
             "percent": 100
-                        }
+        }
     ]
 }

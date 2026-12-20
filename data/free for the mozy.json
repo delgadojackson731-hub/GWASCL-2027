@@ -2,7 +2,9 @@
     "id": 94046169,
     "name": "free for the mozy",
     "author": "JeDoesStuff",
-    "creators": ["JeDoesStuff"],
+    "creators": [
+        "JeDoesStuff"
+    ],
     "verifier": "JeDoesStuff",
     "verification": "https://www.youtube.com/watch?v=AX42xh0wTEc",
     "percentToQualify": "100",
@@ -19,16 +21,9 @@
             "link": "https://youtu.be/zkbZMbcQ3I8?si=tOEPSR0ZXJfyrsmf",
             "percent": 100,
             "hz": "60"
-        
         },
         {
-        "user": "AstroGuy",
-            "link": "https://youtu.be/ttV96RgVk8I?si=_0Tu-8QT_wXmEnk5",
-            "hz": 240,
-            "percent": 100
-     },
-        {
-        "user": "clairetrt",
+            "user": "clairetrt",
             "link": "https://youtu.be/ttV96RgVk8I?si=_0Tu-8QT_wXmEnk5",
             "hz": 240,
             "percent": 100

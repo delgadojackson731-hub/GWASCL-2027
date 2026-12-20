@@ -1,8 +1,10 @@
- {
+{
     "id": 128723870,
     "name": "Wrath of the 60fps",
     "author": "Squeeg",
-    "creators": ["Squeeg,Angopr"],
+    "creators": [
+        "Squeeg,Angopr"
+    ],
     "verifier": "AngoPR",
     "verification": "https://youtu.be/lBgUfY4Q50g?si=MVXGga_fzqUHya_6",
     "percentToQualify": 100,
@@ -25,21 +27,14 @@
             "link": "https://www.youtube.com/watch?v=0scKDR0n6aU&t=1116s",
             "hz": 240,
             "percent": 100
-       },
+        },
         {
             "user": "ZeorixGD",
             "link": "https://www.youtube.com/watch?v=0scKDR0n6aU&t=1116s",
             "hz": 240,
             "percent": 100
-},
-        {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=0scKDR0n6aU&t=1116s",
-            "hz": 240,
-            "percent": 100
-
         },
-                                               {
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,

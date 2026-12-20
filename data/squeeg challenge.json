@@ -8,7 +8,6 @@
     "percentToQualify": "100",
     "password": "Alternating/CBF",
     "records": [
-        
         {
             "user": "shafikdabest",
             "link": "https://youtu.be/SJep-w45ieY?si=yMFcQ1PWlciPOtzO",
@@ -22,22 +21,10 @@
             "hz": "240"
         },
         {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/g48iFZ4M9mA",
-            "percent": 100,
-            "hz": "240"
-       },
-        {
             "user": "zeorixgd",
             "link": "https://youtu.be/g48iFZ4M9mA",
             "percent": 100,
             "hz": "240"
-        },
-         {
-            "user": "ShayPlaz",
-            "link": "https://youtu.be/B_VrMLQq1G0?si=bgEg92U4nhfX1rcL",
-            "percent": 100,
-            "hz": "cbf"
         }
     ]
 }

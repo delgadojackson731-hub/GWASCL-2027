@@ -2,7 +2,9 @@
     "id": 73836925,
     "name": "Sakupen Circles Spam",
     "author": "Meowpau",
-    "creators": ["Nick24"],
+    "creators": [
+        "Nick24"
+    ],
     "verifier": "Skylar",
     "verification": "https://youtu.be/tW63lGFJgoE",
     "percentToQualify": "100",
@@ -31,7 +33,7 @@
             "link": "https://youtu.be/uhJRaPks59g",
             "percent": 100,
             "hz": "240"
-        },       
+        },
         {
             "user": "Whizkid05",
             "link": "https://youtu.be/uhJRaPks59g",
@@ -79,7 +81,7 @@
             "link": "https://youtu.be/uhJRaPks59g",
             "percent": 100,
             "hz": "CBF"
-        },       
+        },
         {
             "user": "ad3usgmd",
             "link": "https://www.youtube.com/watch?v=gyz42lFNH-g",
@@ -100,12 +102,6 @@
         },
         {
             "user": "ChiikawaGD",
-            "link": "https://youtu.be/uhJRaPks59g",
-            "hz": "CBF",
-            "percent": 100
-        },
-        {
-            "user": "AstroGuy",
             "link": "https://youtu.be/uhJRaPks59g",
             "hz": "CBF",
             "percent": 100

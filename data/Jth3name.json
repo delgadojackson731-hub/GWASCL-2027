@@ -2,7 +2,9 @@
     "id": 65309647,
     "name": "J",
     "author": "Th3name",
-    "creators": ["Th3name"],
+    "creators": [
+        "Th3name"
+    ],
     "verifier": "NXISE",
     "verification": "https://www.youtube.com/watch?v=C7UtVhAWF4s",
     "percentToQualify": "100",
@@ -25,13 +27,13 @@
             "link": "https://www.youtube.com/watch?v=MgXGlj8Ln-Q",
             "percent": 100,
             "hz": "60"
-        },        
+        },
         {
             "user": "Frozix",
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g",
             "hz": 60,
             "percent": 100
-        },        
+        },
         {
             "user": "PureL",
             "link": "https://medal.tv/games/geometry-dash/clips/iHydJsOkJOHc6E4FL?invite=cr-MSxGMTEsNDY0ODc4OSw",
@@ -55,13 +57,6 @@
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g",
             "hz": 60,
             "percent": 100
-       },
-        {
-            "user": "AstroGuy",
-            "link": "https://medal.tv/games/geometry-dash/clips/mEgjmCbYpWjjcpp6D?invite=cr-MSwweWssNDcyMzE5NTg3",
-            "hz": 60,
-            "percent": 100
-       
         }
     ]
 }

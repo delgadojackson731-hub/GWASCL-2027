@@ -2,59 +2,55 @@
     "id": 128613232,
     "name": "Wotm rt version",
     "author": "Angopr",
-    "creators": ["Squeeg,Angopr"],
+    "creators": [
+        "Squeeg,Angopr"
+    ],
     "verifier": "AngoPR",
     "verification": "https://youtu.be/UtvwwIVK1yg?si=7zMXfWyrDIKGEBvp",
     "percentToQualify": 100,
     "password": "Rake/CBF",
     "records": [
-                {
+        {
             "user": "0rkyn",
             "link": "https://medal.tv/games/geometry-dash/clips/mstcYdjQ5vN0Ugnhf?invite=cr-MSw4cjgsNTcxMTM1ODk0&v=24",
             "percent": 100,
             "hz": 240
         },
-                        {
+        {
             "user": "G1rcy",
             "link": "https://youtu.be/FCaVhxVOZ2c",
             "percent": 100,
             "hz": 240
         },
         {
-        "user": "shafikdabest",
-        "link": "https://www.youtube.com/watch?v=boSW_qa8FCI",
-        "hz": "CBF",
-        "percent": 100
+            "user": "shafikdabest",
+            "link": "https://www.youtube.com/watch?v=boSW_qa8FCI",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-        "user": "SmellY",
-        "link": "https://www.youtube.com/watch?v=boSW_qa8FCI",
-        "hz": "CBF",
-        "percent": 100
+            "user": "SmellY",
+            "link": "https://www.youtube.com/watch?v=boSW_qa8FCI",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-        "user": "AP-Marsfr",
-        "link": "https://www.youtube.com/watch?v=boSW_qa8FCI",
-        "hz": "CBF",
-        "percent": 100
-       },
-        {
-        "user": "Itzrealmerk",
-        "link": "https://youtu.be/HWv-K5pApks",
-        "hz": "CBF",
-        "percent": 100
-       },
-        {
-        "user": "AstroGuy",
-        "link": "https://youtu.be/jkZ1wSpPl5Y",
-        "hz": "CBF",
-        "percent": 100
+            "user": "AP-Marsfr",
+            "link": "https://www.youtube.com/watch?v=boSW_qa8FCI",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-        "user": "TheBridgerMC",
-        "link": "https://youtu.be/jkZ1wSpPl5Y",
-        "hz": "CBF",
-        "percent": 100
+            "user": "Itzrealmerk",
+            "link": "https://youtu.be/HWv-K5pApks",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "TheBridgerMC",
+            "link": "https://youtu.be/jkZ1wSpPl5Y",
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "Delgado_Yeet_404",
@@ -62,7 +58,7 @@
             "hz": 240,
             "percent": 100
         },
-                                               {
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,

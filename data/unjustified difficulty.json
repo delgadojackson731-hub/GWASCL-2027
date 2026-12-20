@@ -9,53 +9,40 @@
     "password": "Rake/CBF",
     "records": [
         {
-           
-                "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
+            "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
             "link": "https://www.youtube.com/watch?v=eUQZcXrciRA",
             "hz": 240,
             "percent": 100
-       },
-                                            {
-                "user": "Radiant",
+        },
+        {
+            "user": "Radiant",
             "link": "https://youtu.be/V0Iw3vdV9is",
             "hz": 240,
             "percent": 100
         },
-              {
-                "user": "ShayPlaz",
-            "link": "https://youtu.be/XzD0V9PKxMg?si=vQs_3clGFVCFSagx",
-            "hz": 60,
-            "percent": 100
-        },
-              {
-                "user": "AstroGuy",
-            "link": "https://youtu.be/XzD0V9PKxMg?si=vQs_3clGFVCFSagx",
-            "hz": 60,
-            "percent": 100
-              },
-                                               {
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,
             "percent": 100
         },
-         {
+        {
             "user": "SmellY",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,
             "percent": 100
         },
-                                                {
+        {
             "user": "util",
             "link": "https://www.youtube.com/watch?v=naD7mobsgi4",
             "hz": 240,
             "percent": 100
         },
         {
-                                                   "user": "CashMonkey78",
-                                                   "link": "https://www.youtube.com/watch?v=cQ1LUzf6wc0",
-                                                   "hz": 360,
-                                                   "percent": 100
+            "user": "CashMonkey78",
+            "link": "https://www.youtube.com/watch?v=cQ1LUzf6wc0",
+            "hz": 360,
+            "percent": 100
         }
     ]
 }

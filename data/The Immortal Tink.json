@@ -2,26 +2,21 @@
     "id": 141889654,
     "name": "The Immortal Tink",
     "author": "AP-Marsfr",
-    "creators": ["AP-Marsfr"],
+    "creators": [
+        "AP-Marsfr"
+    ],
     "verifier": "Squeeg",
     "verification": "https://youtu.be/KwsZK4YTn3k",
     "percentToQualify": "100",
     "password": "Jitterrake/CBF",
     "records": [
-    
-            {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=BqakIzuQqvw",
-            "hz": 240,
-            "percent": 100
-            },
-                                                                                                                                                                                                                                              {
+        {
             "user": "evnado",
             "link": "https://youtu.be/wLL4VePS5gI",
             "hz": 240,
             "percent": 100
         },
-                                                                                                                                                                                                                        {
+        {
             "user": "Radiant",
             "link": "https://youtu.be/wLL4VePS5gI",
             "hz": 240,

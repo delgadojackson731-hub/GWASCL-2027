@@ -2,7 +2,9 @@
     "id": 132236436,
     "name": "TAA Leaked",
     "author": "Squeeg",
-    "creators": ["Squeeg, SomeDudeV3"],
+    "creators": [
+        "Squeeg, SomeDudeV3"
+    ],
     "verifier": "Squeeg",
     "verification": "https://www.youtube.com/watch?v=2OH6mN3QcGA",
     "percentToQualify": 100,
@@ -14,16 +16,10 @@
             "percent": 100,
             "hz": 240
         },
-                                            {
-                "user": "AP-Marsfr",
+        {
+            "user": "AP-Marsfr",
             "link": "https://www.youtube.com/watch?v=eUQZcXrciRA",
             "hz": 240,
-            "percent": 100
-        },
-              {
-                "user": "ShayPlaz",
-            "link": "https://youtu.be/5WSj48v7pNw?si=MdUOzniA9s5XDmHQ",
-            "hz": 60,
             "percent": 100
         }
     ]

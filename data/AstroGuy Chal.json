@@ -2,18 +2,12 @@
     "id": 141782236,
     "name": "AstroGuy Chal",
     "author": "Squeeg",
-    "creators": ["Squeeg"],
+    "creators": [
+        "Squeeg"
+    ],
     "verifier": "Thepaekboy",
     "verification": "https://www.youtube.com/watch?v=FKsDxG00kp4",
     "percentToQualify": 100,
     "password": "Alternating/CBF",
-    "records": [
-    {
-             "user": "AstroGuy",
-             "link": "https://www.youtube.com/watch?v=uhJRaPks59g&t=6s",
-             "hz": "CBF",
-             "percent": 100
-       
-        }
-    ]
+    "records": []
 }

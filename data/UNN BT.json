@@ -2,7 +2,9 @@
     "id": 131700181,
     "name": "UNN Bugatti Tutorial",
     "author": "Shayplaz",
-    "creators": ["Shayplaz"],
+    "creators": [
+        "Shayplaz"
+    ],
     "verifier": "Delgado_Yeet_404",
     "verification": "https://youtu.be/tLySS5dhDDs",
     "percentToQualify": "100",
@@ -19,17 +21,12 @@
             "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
             "hz": 360,
             "percent": 100
-         },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
-            "hz": 360,
-            "percent": 100
-         },
+        },
         {
             "user": "jeysce",
             "link": "https://youtu.be/ioFULhcGl_M?is=RU_i4GZzJjyrY1IF",
             "hz": 360,
             "percent": 100
-        }]
+        }
+    ]
 }

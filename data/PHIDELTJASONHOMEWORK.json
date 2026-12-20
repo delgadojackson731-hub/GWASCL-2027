@@ -9,10 +9,10 @@
     "password": "Altjitter/Ludwig/60FPS",
     "records": [
         {
-          "user": "aelzfr",
-          "hz": "60",
-          "link": "https://www.youtube.com/watch?v=MJzpYCYTdw8&ab_channel=aelzfr",
-          "percent": 100
+            "user": "aelzfr",
+            "hz": "60",
+            "link": "https://www.youtube.com/watch?v=MJzpYCYTdw8&ab_channel=aelzfr",
+            "percent": 100
         },
         {
             "user": "loooookkk",
@@ -28,12 +28,6 @@
         },
         {
             "user": "F1erzza",
-            "link": "https://youtu.be/ytYrs4Mu48M",
-            "hz": 60,
-            "percent": 100
-        },
-        {
-            "user": "AstroGuy",
             "link": "https://youtu.be/ytYrs4Mu48M",
             "hz": 60,
             "percent": 100

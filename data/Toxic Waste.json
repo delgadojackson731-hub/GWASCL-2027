@@ -2,31 +2,26 @@
     "id": 134980318,
     "name": "toxic waste",
     "author": "ywuChaos",
-    "creators": ["DelgadoYeet404, SumdudeV3, canela, Liknod"],
+    "creators": [
+        "DelgadoYeet404, SumdudeV3, canela, Liknod"
+    ],
     "verifier": "liknod",
     "verification": "https://www.youtube.com/watch?v=A0Bdwyka5ic",
     "percentToQualify": "100",
     "password": "Ludwig/Altjitter/CBF",
     "description": "dedicated to f1erzza and stamina god dy404. -Liknod",
-     "records": [
-                                                    {
-   "user": "G1rcy",
-   "link": "https://www.youtube.com/watch?v=0scKDR0n6aU",
-   "hz": 240,
-   "percent": 100
-    },
-                 {
-        "user": "AstroGuy",
-        "link": "https://www.youtube.com/watch?v=SHGoPHXfyco",
-        "hz": "CBF",
-        "percent": 100
+    "records": [
+        {
+            "user": "G1rcy",
+            "link": "https://www.youtube.com/watch?v=0scKDR0n6aU",
+            "hz": 240,
+            "percent": 100
         },
-                 {
-        "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
-        "link": "https://www.youtube.com/watch?v=KGpCJGg6lnU",
-        "hz": "CBF",
-        "percent": 100
-     
-                 }
+        {
+            "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
+            "link": "https://www.youtube.com/watch?v=KGpCJGg6lnU",
+            "hz": "CBF",
+            "percent": 100
+        }
     ]
 }

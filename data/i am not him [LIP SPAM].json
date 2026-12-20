@@ -2,17 +2,12 @@
     "id": 132761148,
     "name": "i am not him [LIP SPAM]",
     "author": "Xed01",
-    "creators": ["Xed01"],
+    "creators": [
+        "Xed01"
+    ],
     "verifier": "tFluffy",
     "verification": "https://youtu.be/jpR6rcOAepw",
     "percentToQualify": "100",
     "password": "Lip Spam/80FPS",
-    "records": [
-     {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=uhJRaPks59g&t=1s&pp=ygUQSSB3YXMgZ29vZCBhdCBpdA%3D%3D",
-            "hz": 240,
-            "percent": 100
-                        }
-    ]
+    "records": []
 }

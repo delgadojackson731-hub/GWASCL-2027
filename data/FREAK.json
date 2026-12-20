@@ -1,42 +1,38 @@
 {
-"id": 132578087,
-"name": "Unnamed Freakness",
-"author": "DelgadoYeet404",
-"creators": ["Delgado_Yeet_404, SomeDudeV3, Canela, Squeeg"],
-"verifier": "Delgado_Yeet_404",
-"verification": "https://youtu.be/6RkdGCryNYg",
-"percentToQualify": 100,
-"password": "Altjitter/Ludwig/CBF",
-"records": [
+    "id": 132578087,
+    "name": "Unnamed Freakness",
+    "author": "DelgadoYeet404",
+    "creators": [
+        "Delgado_Yeet_404, SomeDudeV3, Canela, Squeeg"
+    ],
+    "verifier": "Delgado_Yeet_404",
+    "verification": "https://youtu.be/6RkdGCryNYg",
+    "percentToQualify": 100,
+    "password": "Altjitter/Ludwig/CBF",
+    "records": [
         {
             "user": "AngoPR",
             "link": "https://youtu.be/0zfTVTrhaZg?si=8SLkVBnkVAKTarHC",
             "percent": 100,
             "hz": 240
         },
-    {
+        {
             "user": "G1rcy",
             "link": "https://youtu.be/_tbU-M-ko70?si=4W8fCyM1l035NyHo",
             "hz": 360,
             "percent": 100
-           },
-    {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/_tbU-M-ko70?si=4W8fCyM1l035NyHo",
-            "hz": 360,
-            "percent": 100
-             },
-    {
+        },
+        {
             "user": "jeysce",
             "link": "https://youtu.be/_tbU-M-ko70?si=4W8fCyM1l035NyHo",
             "hz": 360,
             "percent": 100
-     },
-            {
+        },
+        {
             "user": "shafikdabest",
             "link": "https://youtube.com/live/qsULRwDB7vU",
             "percent": 100,
             "hz": "240"
-    }
+        }
     ]
 }

@@ -31,7 +31,7 @@
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g",
             "percent": 100,
             "hz": "CBF"
-        },       
+        },
         {
             "user": "ywuChaos",
             "link": "https://www.youtube.com/watch?v=_rHJDhXumcw",
@@ -55,18 +55,6 @@
             "link": "https://www.youtube.com/watch?v=FnYQdJ3AcSM",
             "hz": "CBF",
             "percent": 100
-        },
-        {
-            "user": "ClawBuckle",
-            "link": "https://www.youtube.com/shorts/FS3HPLMbvtU?feature=share",
-            "percent": 100,
-            "hz": "240"
-      },
-        {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/shorts/FS3HPLMbvtU?feature=share",
-            "percent": 100,
-            "hz": "240"
         }
     ]
 }

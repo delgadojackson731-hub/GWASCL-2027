@@ -2,38 +2,34 @@
     "id": 115562797,
     "name": "The Deep Dark",
     "author": "SomeDudeV3",
-    "creators": ["SomeDudeV3"],
+    "creators": [
+        "SomeDudeV3"
+    ],
     "verifier": "SomeDudeV3",
     "verification": "https://www.youtube.com/watch?v=63uu09unMds",
     "percentToQualify": 85,
     "password": "Rake/CBF",
     "description": "Sorry Je, it was fun while it lasted I guess. -SomeDudeV3",
     "records": [
-                        {
+        {
             "user": "Canela",
             "link": "https://www.youtube.com/shorts/g6MIlpw-Io0",
             "hz": 240,
             "percent": 100
         },
-                                {
-        "user": "wSellout",
-        "link": "",
-        "hz":240,
-        "percent": 100
-        },
-                                        {
-            "user": "AstroGuy",
+        {
+            "user": "wSellout",
             "link": "",
             "hz": 240,
             "percent": 100
         },
-                                        {
+        {
             "user": "Delgado_Yeet_404",
             "link": "",
             "hz": 240,
             "percent": 100
         },
-                                {
+        {
             "user": "evnado",
             "link": "https://www.youtube.com/watch?v=sObzKY0K5tc",
             "hz": 240,

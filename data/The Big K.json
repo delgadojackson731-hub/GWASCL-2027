@@ -2,12 +2,15 @@
     "id": 136704209,
     "name": "The Big Kirk",
     "author": "DelgadoYeet404",
-    "creators": ["DelgadoYeet404, Canela, SomedudeV3"],
+    "creators": [
+        "DelgadoYeet404, Canela, SomedudeV3"
+    ],
     "verifier": "Delgado_Yeet_404",
     "verification": "https://youtu.be/0x6l35BL5wM",
     "percentToQualify": 100,
     "password": "AltJitter/Ludwig/CBF/No RT",
-    "records": [{
+    "records": [
+        {
             "user": "AngoPR",
             "link": "https://youtu.be/JsFIlp3kGqQ?si=3D-E7yG3wLaGtiQK",
             "percent": 100,
@@ -18,7 +21,7 @@
             "link": "https://youtu.be/_tbU-M-ko70?si=4W8fCyM1l035NyHo",
             "hz": 360,
             "percent": 100
-           },
+        },
         {
             "user": "Itzrealmerk",
             "link": "https://youtu.be/BEdNKWHuq6E",
@@ -30,14 +33,8 @@
             "link": "https://youtu.be/AZUMa5nMYEM",
             "hz": 240,
             "percent": 100
-         },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/AZUMa5nMYEM",
-            "hz": 240,
-            "percent": 100
         },
-                {
+        {
             "user": "evnado",
             "link": "https://youtu.be/DFgGZAFY758?si=wIm9I4YSChy7wDbl",
             "hz": 240,

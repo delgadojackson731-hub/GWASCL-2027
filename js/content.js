@@ -32,6 +32,22 @@ export function getSpamMethods(password) {
     );
 }
 
+export function isExcludedLeaderboardUser(user) {
+  if (typeof user !== "string") {
+    return false;
+  }
+
+  const normalized = user.trim().toLowerCase();
+  return normalized === "astroguy" ||
+    normalized === "astro guy" ||
+    normalized === "astroguys" ||
+    normalized === "clawbuckle" ||
+    normalized === "shayplaz" ||
+    normalized === "shayplazyt" ||
+    normalized === "squeeg" ||
+    normalized === "squeegd";
+}
+
 function getListFileName() {
   let params = new URLSearchParams(document.location.search);
   let whichList = params.get("list");
@@ -346,31 +362,33 @@ export async function fetchLeaderboard(list) {
 
     // Verification
 
-    const verifier = Object.keys(scoreMap).find(
-      (u) => u.toLowerCase() === level.verifier.toLowerCase(),
-    ) || level.verifier;
+    if (!isExcludedLeaderboardUser(level.verifier)) {
+      const verifier = Object.keys(scoreMap).find(
+        (u) => u.toLowerCase() === level.verifier.toLowerCase(),
+      ) || level.verifier;
 
-    scoreMap[verifier] ??= {
-      verified: [],
+      scoreMap[verifier] ??= {
+        verified: [],
 
-      completed: [],
+        completed: [],
 
-      progressed: [],
+        progressed: [],
 
-      created: [],
-    };
+        created: [],
+      };
 
-    const { verified } = scoreMap[verifier];
+      const { verified } = scoreMap[verifier];
 
-    verified.push({
-      rank: rank + 1,
+      verified.push({
+        rank: rank + 1,
 
-      level: level.name,
+        level: level.name,
 
-      score: score(rank + 1, 100, level.percentToQualify),
+        score: score(rank + 1, 100, level.percentToQualify),
 
-      link: level.verification,
-    });
+        link: level.verification,
+      });
+    }
 
     // Records
 
@@ -378,6 +396,10 @@ export async function fetchLeaderboard(list) {
     const spamMethod = spamMethods.length === 1 ? spamMethods[0] : null;
 
     level.records.forEach((record) => {
+      if (isExcludedLeaderboardUser(record.user)) {
+        return;
+      }
+
       const user = Object.keys(scoreMap).find(
         (u) => u.toLowerCase() === record.user.toLowerCase(),
       ) || record.user;
@@ -435,6 +457,9 @@ export async function fetchLeaderboard(list) {
 
     for (let index = 0; index < creators.length; index++) {
       const currentCreator = creators[index];
+      if (isExcludedLeaderboardUser(currentCreator)) {
+        continue;
+      }
 
       const creator = Object.keys(scoreMap).find(
         (u) => u.toLowerCase() === String(currentCreator).toLowerCase(),
@@ -529,35 +554,41 @@ export async function fetchCreatorLeaderboard() {
 
     // Verification
 
-    const verifier = Object.keys(scoreMap).find(
-      (u) => u.toLowerCase() === level.verifier.toLowerCase(),
-    ) || level.verifier;
+    if (!isExcludedLeaderboardUser(level.verifier)) {
+      const verifier = Object.keys(scoreMap).find(
+        (u) => u.toLowerCase() === level.verifier.toLowerCase(),
+      ) || level.verifier;
 
-    scoreMap[verifier] ??= {
-      verified: [],
+      scoreMap[verifier] ??= {
+        verified: [],
 
-      completed: [],
+        completed: [],
 
-      progressed: [],
+        progressed: [],
 
-      created: [],
-    };
+        created: [],
+      };
 
-    const { verified } = scoreMap[verifier];
+      const { verified } = scoreMap[verifier];
 
-    verified.push({
-      rank: rank + 1,
+      verified.push({
+        rank: rank + 1,
 
-      level: level.name,
+        level: level.name,
 
-      score: 0,
+        score: 0,
 
-      link: level.verification,
-    });
+        link: level.verification,
+      });
+    }
 
     // Records
 
     level.records.forEach((record) => {
+      if (isExcludedLeaderboardUser(record.user)) {
+        return;
+      }
+
       const user = Object.keys(scoreMap).find(
         (u) => u.toLowerCase() === record.user.toLowerCase(),
       ) || record.user;
@@ -611,6 +642,9 @@ export async function fetchCreatorLeaderboard() {
 
     for (let index = 0; index < creators.length; index++) {
       const currentCreator = creators[index];
+      if (isExcludedLeaderboardUser(currentCreator)) {
+        continue;
+      }
 
       const creator = Object.keys(scoreMap).find(
         (u) => u.toLowerCase() === String(currentCreator).toLowerCase(),

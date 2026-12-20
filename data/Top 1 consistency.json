@@ -2,48 +2,45 @@
     "id": 129061939,
     "name": "Top 1 consistency",
     "author": "Xed",
-    "creators": ["Xed"],
+    "creators": [
+        "Xed"
+    ],
     "verifier": "Xed",
     "verification": "https://www.youtube.com/watch?v=HFfOpLqCR5o",
     "percentToQualify": 96,
     "password": "Rake/CBF/No RT",
-    "records": [{
+    "records": [
+        {
             "user": "Chessz",
             "link": "https://www.youtube.com/watch?v=zMojNxEc6po",
             "hz": 240,
             "percent": 100
         },
-                                                                                                    {
-                "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
+        {
+            "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
             "link": "https://www.youtube.com/watch?v=eUQZcXrciRA",
             "hz": 240,
             "percent": 100
-                                                                                                    }, 
-                                                                                                        {
-                "user": "shafikdabest",
+        },
+        {
+            "user": "shafikdabest",
             "link": "https://www.youtube.com/watch?v=eUQZcXrciRA",
             "hz": 240,
             "percent": 100
-                                                                                                    },
-                                                    {
-                "user": "Draggeye",
+        },
+        {
+            "user": "Draggeye",
             "link": "https://www.youtube.com/watch?v=FZ8IDpZBe34",
             "hz": 240,
             "percent": 100
-         },
-                    {
-                "user": "Radiant",
+        },
+        {
+            "user": "Radiant",
             "link": "https://youtu.be/V0Iw3vdV9is",
             "hz": 240,
             "percent": 100
-                                                   },
-                                {
-                "user": "AstroGuy",
-            "link": "https://youtu.be/5Mo5-HpPfHo",
-            "hz": 60,
-            "percent": 100  
-                    },
-                                        {
+        },
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,

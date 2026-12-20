@@ -8,25 +8,19 @@
     "percentToQualify": "100",
     "password": "Rake/CBF",
     "records": [
-                {
+        {
             "user": "AngoPR",
             "link": "https://youtu.be/6GAmSD-GYOg",
             "percent": 100,
             "hz": 240
         },
-                                        {
+        {
             "user": "G1rcy",
             "link": "https://www.youtube.com/watch?v=JnXzG2JxM7U",
             "percent": 100,
             "hz": 240
-         },
-                                {
-                "user": "AstroGuy",
-            "link": "https://youtu.be/5Mo5-HpPfHo",
-            "hz": 60,
-            "percent": 100
-                                        },
-                                               {
+        },
+        {
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,

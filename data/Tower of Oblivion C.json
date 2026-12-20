@@ -8,26 +8,20 @@
     "percentToQualify": "100",
     "password": "Ludwig/Altjitter/CBF",
     "records": [
-            {
+        {
             "user": "TheBridgerMC",
             "link": "https://youtu.be/r4jgoRZRgDk?si=btSqnPlqJ3QmgrtE",
             "hz": 240,
             "percent": 100
         },
-                                                            {
-   "user": "G1rcy",
-   "link": "https://www.youtube.com/watch?v=0scKDR0n6aU",
-   "hz": 240,
-   "percent": 100
-    },
         {
-            "user": "Itzrealmerk",
-            "link": "https://youtu.be/Vd0xcPkwfNk?si=m4w0dmM5XZk_YtQL",
+            "user": "G1rcy",
+            "link": "https://www.youtube.com/watch?v=0scKDR0n6aU",
             "hz": 240,
             "percent": 100
         },
         {
-            "user": "AstroGuy",
+            "user": "Itzrealmerk",
             "link": "https://youtu.be/Vd0xcPkwfNk?si=m4w0dmM5XZk_YtQL",
             "hz": 240,
             "percent": 100
@@ -38,8 +32,8 @@
             "hz": 240,
             "percent": 100
         },
-                                                                                    {
-                "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
+        {
+            "user": "𝒩𝒪𝒞_𝐸𝒸𝓁𝒾𝓅𝓈𝑒𝒹",
             "link": "https://www.youtube.com/watch?v=eUQZcXrciRA",
             "hz": 240,
             "percent": 100

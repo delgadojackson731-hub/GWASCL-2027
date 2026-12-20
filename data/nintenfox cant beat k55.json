@@ -8,16 +8,9 @@
     "percentToQualify": "100",
     "password": "Alternating/CBF",
     "records": [
-       
         {
             "user": "SmellY",
             "link": "https://www.youtube.com/watch?v=kewpgmC59jU",
-            "percent": 100,
-            "hz": "240"
-        },
-        {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/g48iFZ4M9mA",
             "percent": 100,
             "hz": "240"
         },
@@ -39,11 +32,11 @@
             "hz": 240,
             "percent": 100
         },
-                                      {
+        {
             "user": "CyanZone",
             "link": "https://www.youtube.com/watch?v=E0ogH6s7IAM",
             "hz": "CBF",
             "percent": 100
-                }       
+        }
     ]
 }

@@ -7,12 +7,7 @@
     "verification": "https://www.youtube.com/watch?v=ReNyeR0LNPc",
     "percentToQualify": "100",
     "password": "Altjitter/Ludwig/CBF",
-    "records": [{
-            "user": "AstroGuy",
-            "link": "https://youtu.be/1KPeBF0gQsw",
-            "hz": 240,
-            "percent": 100
-      },
+    "records": [
         {
             "user": "AngoPR",
             "link": "https://youtu.be/AxptNIFKULw?si=7FJ2GUm6FUYqes1V",
@@ -30,7 +25,7 @@
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g&t=1s&pp=ygUQSSB3YXMgZ29vZCBhdCBpdA%3D%3D",
             "hz": 240,
             "percent": 100
-       },
+        },
         {
             "user": "shafikdabest",
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g&t=1s&pp=ygUQSSB3YXMgZ29vZCBhdCBpdA%3D%3D",

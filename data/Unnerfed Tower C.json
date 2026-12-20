@@ -9,25 +9,17 @@
     "password": "Jitterrake/CBF",
     "description": "Canela couldn't even beat this...are you not entertained?",
     "records": [
-    {    
+        {
             "user": "Radiant",
             "link": "https://www.youtube.com/@Aquatic-SGD",
             "hz": "22",
             "percent": 100
-    },
-            {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=BqakIzuQqvw",
-            "hz": 240,
-            "percent": 100
-            
-    }, 
-         {
+        },
+        {
             "user": "SmellY",
             "link": "https://medal.tv/games/geometry-dash/clips/o0qmAfQqoRB9UX6HC?invite=cr-MSx6N08sNjI2Nzg2OTk5",
             "hz": 240,
             "percent": 100
-            
-    }
+        }
     ]
 }

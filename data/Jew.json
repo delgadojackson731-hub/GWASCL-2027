@@ -8,38 +8,37 @@
     "percentToQualify": "100",
     "password": "Alternating/Jitter/CBF",
     "records": [
-                        {
-        "user": "zher14",
-        "link": "https://youtu.be/bxTjwmf2kbw?si=m_gdVQiXbjJ8Mo3_",
-        "hz": "CBF",
-        "percent": 100
-        },
-                                        {
-        "user": "Alex",
-        "link": "https://youtu.be/U9X_7IFzKDs?si=Cog18ariboxRlbqI",
-        "hz": "CBF",
-        "percent": 100
-        },
-                                            {
-        "user": "Delgado_Yeet_404",
-        "link": "https://youtu.be/ClWi7ES7GD8?si=pXnDZ8ifzqzu8XHH",
-        "hz": "CBF",
-        "percent": 100
-        },
-        
         {
-        "user": "Random 5th grader from my school😭",
-        "link": "https://youtu.be/dibsxEGKLNI?si=8c1HgiVdcf7p53-6",
-        "hz": "CBF",
-        "percent": 100
+            "user": "zher14",
+            "link": "https://youtu.be/bxTjwmf2kbw?si=m_gdVQiXbjJ8Mo3_",
+            "hz": "CBF",
+            "percent": 100
         },
-                        {
-        "user": "esbyami",
-        "link": "https://discord.com/channels/1420111313220403444/1460122686440345713/1487884747408408597",
-        "hz": "CBF",
-        "percent": 100
+        {
+            "user": "Alex",
+            "link": "https://youtu.be/U9X_7IFzKDs?si=Cog18ariboxRlbqI",
+            "hz": "CBF",
+            "percent": 100
         },
-                	                {
+        {
+            "user": "Delgado_Yeet_404",
+            "link": "https://youtu.be/ClWi7ES7GD8?si=pXnDZ8ifzqzu8XHH",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "Random 5th grader from my school😭",
+            "link": "https://youtu.be/dibsxEGKLNI?si=8c1HgiVdcf7p53-6",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "esbyami",
+            "link": "https://discord.com/channels/1420111313220403444/1460122686440345713/1487884747408408597",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
             "user": "Cyber<3<3",
             "percent": 100,
             "hz": 240
@@ -49,7 +48,6 @@
             "link": "https://youtu.be/krxcz1yjjJk?si=TtrQHEVCD971MaLU",
             "percent": 100,
             "hz": "60"
-       
         },
         {
             "user": "G1rcy",
@@ -57,13 +55,13 @@
             "hz": 240,
             "percent": 100
         },
-                {
+        {
             "user": "willou",
             "link": "https://www.youtube.com/watch?v=iJUdUVraPw8",
             "hz": 240,
             "percent": 100
         },
-                        {
+        {
             "user": "Jeysce",
             "link": "https://medal.tv/games/geometry-dash/clips/mfO2zoIwdiSem7ucx?invite=cr-MSxyWVMsNTUwMTE1ODg0&v=6",
             "hz": 240,
@@ -76,12 +74,6 @@
             "percent": 100
         },
         {
-            "user": "AstroGuy",
-            "link": "https://youtu.be/ttV96RgVk8I",
-            "hz": "60",
-            "percent": 100
-         },
-        {
             "user": "rx1nfall",
             "link": "https://youtu.be/1VWVPECW4tY",
             "hz": "60",
@@ -92,7 +84,7 @@
             "link": "https://youtu.be/1VWVPECW4tY",
             "hz": "60",
             "percent": 100
-       },
+        },
         {
             "user": "Itzrealmerk",
             "link": "https://youtu.be/M-otmbo7f90",
@@ -116,7 +108,7 @@
             "link": "https://discord.com/channels/1420111313220403444/1500162469237100745",
             "hz": "60",
             "percent": 100
-         },
+        },
         {
             "user": "StrawberryGD",
             "link": "https://discord.com/channels/1420111313220403444/1500162469237100745",
@@ -129,101 +121,95 @@
             "hz": "CBF",
             "percent": 100
         },
-        {    
+        {
             "user": "Biniek",
             "link": "https://medal.tv/pl/games/geometry-dash/clips/mD3mlE7YoqVUUHfpw?invite=cr-MSxuZUQsNTE5MTEyODAw&v=33",
             "hz": "240",
             "percent": 100
-       },
-        {    
+        },
+        {
             "user": "Pearperguy",
             "link": "https://medal.tv/pl/games/geometry-dash/clips/mD3mlE7YoqVUUHfpw?invite=cr-MSxuZUQsNTE5MTEyODAw&v=33",
             "hz": "240",
             "percent": 100
-         },
-        {    
+        },
+        {
             "user": "flopabobus",
             "link": "https://medal.tv/pl/games/geometry-dash/clips/mD3mlE7YoqVUUHfpw?invite=cr-MSxuZUQsNTE5MTEyODAw&v=33",
             "hz": "240",
             "percent": 100
         },
-                {    
-            "user": "ShayPlaz",
-            "link": "https://www.youtube.com/watch?v=TsuC_77nnSc",
-            "hz": "240",
-            "percent": 100
-        },
-        {    
+        {
             "user": "polar1s",
             "link": "https://www.youtube.com/watch?v=V1ptSivTwDw&t=12s",
             "hz": "60",
             "percent": 100
         },
-        {    
+        {
             "user": "𝑌𝑢𝑥𝑠ℎ𝑎",
             "link": "https://www.youtube.com/watch?v=V1ptSivTwDw&t=12s",
             "hz": "CBF",
             "percent": 100
-                                         },
-                        {    
+        },
+        {
             "user": "Gonzalinis",
             "link": "https://www.youtube.com/watch?v=TsuC_77nnSc",
             "hz": "240",
             "percent": 100
-                                   },
+        },
         {
             "user": "clairetrt",
             "link": "https://www.youtube.com/watch?v=V1ptSivTwDw&t=12s",
             "percent": 100,
             "hz": 60
-                        },
-                                                              {    
+        },
+        {
             "user": "BILLYBOBERTSONTHE3RD",
             "link": "https://www.youtube.com/watch?v=TsuC_77nnSc",
             "hz": "240",
             "percent": 100
-                         },
-                                              {    
+        },
+        {
             "user": "BunnyLlumi",
             "link": "https://www.youtube.com/watch?v=TsuC_77nnSc",
             "hz": "240",
             "percent": 100
-                                                              },
-        {    
+        },
+        {
             "user": "powergreen",
             "link": "https://www.youtube.com/watch?v=Nj_lr5ADbyI",
             "hz": "240",
             "percent": 100
-                                                                                                                  },
-        {    
+        },
+        {
             "user": "kurona",
             "link": "https://www.youtube.com/watch?v=Nj_lr5ADbyI",
             "hz": "240",
-            "percent": 100      
+            "percent": 100
         },
-                        {    
+        {
             "user": "수생----",
             "link": "https://www.youtube.com/@Aquatic-SGD",
             "hz": "240",
             "percent": 100
-                           },
-        {    
+        },
+        {
             "user": "capitanb0ber",
             "link": "https://www.youtube.com/watch?v=Nj_lr5ADbyI",
             "hz": "240",
             "percent": 100
-                         },
+        },
         {
-        "user": "Deniidk",
-        "link": "https://www.youtube.com/watch?v=kcumkhhaZqQ",
+            "user": "Deniidk",
+            "link": "https://www.youtube.com/watch?v=kcumkhhaZqQ",
             "hz": 240,
             "percent": 100
         },
-                        {    
+        {
             "user": "ZeorixGD",
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g",
             "hz": "240",
             "percent": 100
-                        }
+        }
     ]
 }

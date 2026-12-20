@@ -25,25 +25,12 @@
             "link": "https://www.youtube.com/watch?v=ak9erLfz_xE",
             "percent": 100,
             "hz": "240"
-       },
-        {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=aU5JYspsQZ0&t=150s",
-            "hz": 240,
-            "percent": 100
         },
         {
             "user": "ad3usgmd",
             "link": "https://www.youtube.com/watch?v=aU5JYspsQZ0&t=150s",
             "hz": 240,
             "percent": 100
-        },
-        {
-            "user": "ClawBuckle",
-            "link": "https://youtu.be/1OBCo4YJQcQ",
-            "percent": 100,
-            "hz": "240"
-        
         }
     ]
 }

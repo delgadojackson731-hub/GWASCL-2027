@@ -2,19 +2,15 @@
     "id": 140928465,
     "name": "Modern vip slop",
     "author": "TTSum",
-    "creators": ["TTSum"],
+    "creators": [
+        "TTSum"
+    ],
     "verifier": "shafikdabest",
     "verification": "https://youtu.be/iD3JaSGhSpc",
     "percentToQualify": 100,
     "password": "Altjitter/Ludwig",
     "records": [
-    {
-            "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=sbr2QPEFBKo",
-            "hz": 240,
-            "percent": 100
-        },
-                                {
+        {
             "user": "evnado",
             "link": "https://youtu.be/DFgGZAFY758?si=wIm9I4YSChy7wDbl",
             "hz": 240,

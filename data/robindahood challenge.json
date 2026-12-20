@@ -2,30 +2,25 @@
     "id": 133099790,
     "name": "Robindahood Challenge",
     "author": "Squeeg",
-    "creators": ["Squeeg, SomeDudeV3"],
+    "creators": [
+        "Squeeg, SomeDudeV3"
+    ],
     "verifier": "Squeeg",
     "verification": "https://youtube.com/live/SphUlGGKLlE",
     "percentToQualify": 100,
     "password": "Rake/CBF/No RT",
     "records": [
-                                                                                  
-                    {
-                "user": "Radiant",
+        {
+            "user": "Radiant",
             "link": "https://youtu.be/V0Iw3vdV9is",
             "hz": 240,
-            "percent": 100        
-                     },
-                                                    {
-                "user": "AstroGuy",
-            "link": "https://www.youtube.com/watch?v=FZ8IDpZBe34",
-            "hz": 240,
             "percent": 100
-                    },
-                                                           {
-                "user": "G1rcy",
+        },
+        {
+            "user": "G1rcy",
             "link": "https://www.youtube.com/watch?v=_tbU-M-ko70",
             "hz": 240,
             "percent": 100
-                    }
-                        ]
+        }
+    ]
 }
