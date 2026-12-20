@@ -1,12 +1,12 @@
 :root {
     --color-background: #fbfbfb;
-    --color-on-background: black;
+    --color-on-background: #1f1f1f;
     --color-background-hover: #eeeeef;
-    --color-on-background-hover: black;
+    --color-on-background-hover: #1f1f1f;
     --color-primary: #eeeeef;
-    --color-on-primary: black;
+    --color-on-primary: #1f1f1f;
     --color-error: #de0000;
-    --color-on-error: black;
+    --color-on-error: #1f1f1f;
 	--the-button-on-top: brightness(0) saturate(100%);
 	--level-button: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5));
 	--color-background-list: #fbfbfbde;
