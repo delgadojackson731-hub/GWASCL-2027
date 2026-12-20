@@ -1,5 +1,11 @@
 import routes from './routes.js';
 
+const easterEggTitle = "We are not a cult lmao its a cube game stfu";
+
+if (Math.floor(Math.random() * 250) === 0) {
+    document.title = easterEggTitle;
+}
+
 function readBooleanPreference(key, fallback) {
     try {
         const value = JSON.parse(localStorage.getItem(key));
