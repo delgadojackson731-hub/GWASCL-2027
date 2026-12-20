@@ -33,7 +33,7 @@ const app = Vue.createApp({
     data: () => ({ store }),
 });
 const router = VueRouter.createRouter({
-    history: VueRouter.createWebHistory(),
+    history: VueRouter.createWebHashHistory(),
     routes,
 });
 app.use(router);
