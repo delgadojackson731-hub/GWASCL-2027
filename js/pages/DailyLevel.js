@@ -3,6 +3,7 @@ import Spinner from "../components/Spinner.js";
 import { formatDate, getThumbnailImage } from "../util.js";
 
 const easternTimeZone = "America/New_York";
+const firstEligibleLevelIndex = 600;
 
 function getEasternDateParts(date) {
     return Object.fromEntries(
@@ -118,8 +119,8 @@ export default {
     async mounted() {
         try {
             this.totalLevels = await fetchListCount();
-            if (this.totalLevels < 1) {
-                throw new Error("The level list is empty.");
+            if (this.totalLevels <= firstEligibleLevelIndex) {
+                throw new Error("The level list has no entries ranked after #600.");
             }
 
             await this.loadDailyLevel();
@@ -158,7 +159,9 @@ export default {
         getThumbnailImage,
         async loadDailyLevel() {
             const date = getEasternDate();
-            const index = getDailyLevelIndex(date, this.totalLevels);
+            const eligibleLevelCount = this.totalLevels - firstEligibleLevelIndex;
+            const index = firstEligibleLevelIndex
+                + getDailyLevelIndex(date, eligibleLevelCount);
             const { list } = await fetchListPage(index, 1);
             const [level, failedPath] = list[0] || [];
 
