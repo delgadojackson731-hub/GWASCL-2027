@@ -7,14 +7,7 @@
     "verification": "https://www.youtube.com/watch?v=o30RTLfiwKc",
     "percentToQualify": 100,
     "password": "Lip Spam/CBF",
-    "records": [
-        {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=AmEf6JdvJ6A", 
-            "percent": 100,
-            "hz": "CBF"
-        },
-                                                                        {
+    "records": [{
             "user": "randomperson_360",
             "link": "",
             "hz": "60",

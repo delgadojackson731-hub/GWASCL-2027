@@ -7,14 +7,7 @@
     "verification": "https://youtu.be/8S9Vfu0ioFA",
     "percentToQualify": "100",
     "password": "Altjitter/Ludwig/93FPS",
-    "records": [
-        {
-        "user": "Squeeg",
-        "link": "https://youtube.com/live/qsULRwDB7vU",
-        "percent": 100,
-        "hz": 240
-        },
-        {
+    "records": [{
         "user": "shafikdabest",
         "link": "https://discord.com/channels/1420111313220403444/1420111314847666280/1507874429667905768",
         "hz": "CBF",

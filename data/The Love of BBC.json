@@ -7,15 +7,7 @@
 "verification": "https://youtu.be/bKKzfXcgec8?si=qcMLImg7ithHljcm",
 "percentToQualify": 100,
 "password": "Altjitter/Ludwig/CBF",
-"records": [
-    {
-            "user": "Squeeg",
-            "link": "https://youtu.be/uhJRaPks59g?si=gb59IzXZpNFI4JmV",
-            "percent": 100,
-            "hz": 240
-    
-    },
-        {
+"records": [{
             "user": "jeysce",
             "link": "https://youtu.be/uhJRaPks59g?si=gb59IzXZpNFI4JmV",
             "percent": 100,

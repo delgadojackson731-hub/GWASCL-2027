@@ -15,12 +15,6 @@
         "percent": 100
         },
         {
-        "user": "Squeeg",
-        "link": "https://www.youtube.com/watch?v=sRr9MGSRAEA",
-        "hz": "CBF",
-        "percent": 100
-        },
-        {
         "user": "LightningGD",
         "link": "https://youtu.be/3keSBCCfcE0",
         "hz": "CBF",
@@ -399,6 +393,12 @@
             "user": "ZeorixGD",
             "link": "https://www.youtube.com/watch?v=uhJRaPks59g",
             "hz": "240",
+            "percent": 100
+                        },
+                        {
+            "user": "Octixlol",
+            "link": "https://youtu.be/EZ6tlEr6fwk?is=xrh6fOiPCTM8VuOn",
+            "hz": "CBF",
             "percent": 100
                         }
     ]

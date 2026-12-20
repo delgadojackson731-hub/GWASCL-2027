@@ -7,14 +7,7 @@
     "verification": "https://youtu.be/xibH4Ewv7es",
     "percentToQualify": "100",
     "password": "Rake/CBF",
-    "records": [
-                                                               {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=3Gn3qWygPVY",
-            "hz": 240,
-            "percent": 100
-        },
-                                               {
+    "records": [{
             "user": "evnado",
             "link": "https://youtu.be/XyjbwxSV8RQ?si=H6FAkqEaznvP-9Fq",
             "hz": 240,

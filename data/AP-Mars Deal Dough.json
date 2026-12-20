@@ -8,11 +8,6 @@
     "percentToQualify": "100",
     "password": "Jitter/60FPS",
     "records": [
-                {
-        "user": "Squeeg",
-        "link": "https://www.youtube.com/watch?v=ef0B157R9-s",
-            "hz": "60",
-            "percent": 100
-                                    }
+                
     ]
 }

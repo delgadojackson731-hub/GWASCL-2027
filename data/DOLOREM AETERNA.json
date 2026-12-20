@@ -8,11 +8,6 @@
     "percentToQualify": 100,
     "password": "Ludwig/Altjitter/CBF",
     "records": [
-                {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=F0dCIv1IG-U",
-            "hz": 240,
-            "percent": 100
-        }
+                
     ]
 }

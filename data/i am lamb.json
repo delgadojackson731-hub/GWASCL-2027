@@ -7,15 +7,7 @@
     "verification": "www.youtube.com/watch?v=WBUYYyzwlfU",
     "percentToQualify": 100,
     "password": "Alternating/60FPS",
-    "records": [
-           
-        {
-            "user": "Squeeg",
-      "link": "https://www.youtube.com/watch?v=-0PWcCzGg-Y",
-      "hz": "60",
-      "percent": 100
-        },
-        {
+    "records": [{
             "user": "Shnyuk",
       "link": "https://www.youtube.com/watch?v=U0ffiZomOEY",
       "hz": "60",

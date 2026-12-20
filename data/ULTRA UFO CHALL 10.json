@@ -57,12 +57,5 @@
       "link": "https://youtu.be/-w4xpYLfHIs?si=OR11QmJGw_Rr22Th",
       "hz": "CBF",
       "percent": 100
-        },
-        {
-            "user": "Squeeg",
-            "link": "https://youtube.com/live/qsULRwDB7vU",
-            "percent": 100,
-            "hz": "240"
-        }
-    ]
+        }]
 }

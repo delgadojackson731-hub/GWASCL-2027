@@ -8,12 +8,7 @@
     "percentToQualify": 100,
     "password": "Jitter/CBF",
     "records": [
-                                        {
-            "user": "Squeeg",
-            "link": "",
-            "hz": 240,
-            "percent": 100
-        }
+                                        
     ]
 }
  

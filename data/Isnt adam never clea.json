@@ -7,14 +7,7 @@
     "verification": "https://youtu.be/x_pnfo5EUDA",
     "percentToQualify": 100,
     "password": "Ludwig/CBF",
-    "records": [
-        {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=M8zfyTPHazI",
-            "percent": 100,
-            "hz": 240
-        },
-        {
+    "records": [{
             "user": "LightningGD",
             "link": "https://www.youtube.com/watch?v=75mVNls-Ja0",
             "percent": 100,

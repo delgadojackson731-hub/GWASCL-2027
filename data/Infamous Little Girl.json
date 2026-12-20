@@ -8,11 +8,6 @@
     "percentToQualify": 100,
     "password": "AltJitter/Ludwig/240/No RT",
     "records": [
-        {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=1d3eYceD3XY",
-            "percent": 100,
-            "hz": 240
-        }
+        
     ]
 }

@@ -7,14 +7,7 @@
     "verification": "https://www.youtube.com/watch?v=l38VnqlDJu4",
     "percentToQualify": "100",
     "password": "Alternating/Altjitter/Ludwig/60FPS",
-    "records": [
-        {
-            "user": "Squeeg",
-            "link": "https://www.youtube.com/watch?v=WpooOoA_Zg0",
-            "percent": 100,
-            "hz": 60
-        },
-                                {
+    "records": [{
         "user": "wSellout",
         "link": "",
         "hz":60,
