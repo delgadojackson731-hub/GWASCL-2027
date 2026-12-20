@@ -1,177 +1,27 @@
 [
-        {
-        "role": "owner",
-        "name": "idk__numb",
-        "link": "https://www.youtube.com/@realnumbwentafk"
-    },
-    {
-        "role": "owner",
-        "name": "Squeeg",
-        "link": "https://www.youtube.com/channel/UCCkIsVA7hh8epa3Tf4xT9GA"
-     },
-    {
-        "role": "owner",
-        "name": "Delgado_Yeet_404",
-        "link": "https://www.youtube.com/@Gangsterdino716"
-      },
-    {
-        "role": "owner",
-        "name": "randomperson_360",
-        "link": "https://www.youtube.com/@randomperson_3600"
-     },
-        {
-        "role": "owner",
-        "name": "wucaf",
-        "link": "https://www.youtube.com/@wucaf"
-    },
-    {
-        "role": "owner",
-        "name": "Radiant",
-        "link": "https://spamchallengelist.com/"
-    },
-    {
-        "role": "owner",
-        "name": "AP-Marsfr",
-        "link": "www.youtube.com/channel/UCi7DegXgTvaX9V8Y7By3XqA"
-    },
-        {
-        "role": "owner",
-        "name": "CharlieKirky3",
-        "link": ""
-     },
-        {
-        "role": "owner",
-        "name": "Realtoreeeeee",
-        "link": "https://www.youtube.com/@realtoreeeeee/videos"
-     },
-    {
-        "role": "owner",
-        "name": "BLJ_Broken",
-        "link": "https://www.youtube.com/@BLJBroken/"
-     },
-    {
-        "role": "admin",
-        "name": "WallyBoom2010",
-        "link": "https://scratch.mit.edu/users/Wallyboom2010/"
-    },
-    {
-        "role": "admin",
-        "name": "SmellY",
-        "link": ""
-    },
-    {
-        "role": "admin",
-        "name": "Copsstartkissingmyhotmouth",
-        "link": "https://greywentafk.fandom.com/wiki/Copsstartkissingmyhotmouth"
-    },
-    {
-        "role": "admin",
-        "name": "CashMonkey78",
-        "link": "https://www.youtube.com/channel/UCdxVmzI4_agAA4BJtGbl68A"
-    },
-    {
-        "role": "admin",
-        "name": "KING_MAST3R2O1O",
-        "link": "https://www.youtube.com/@KING_MAST3R2O1O"
-      },
-    {
-        "role": "admin",
-        "name": "Jacoblegged",
-        "link": "https://scratch.mit.edu/users/ECLIPSEteam/"
-    },
-            {
-        "role": "admin",
-        "name": "jsgoofy",
-        "link": "https://www.youtube.com/@Jsgoofy/streams"
-    },
-    {
-        "role": "admin",
-        "name": "Mc-Griddle",
-        "link": "https://scratch.mit.edu/users/ECLIPSEteam/"
-    },
-    {
-        "role": "admin",
-        "name": "Snazzy_XD",
-        "link": "https://www.youtube.com/@Snazzy_XD"
-    },
-    {
-        "role": "admin",
-        "name": "Who4skedYT",
-        "link": "https://scratch.mit.edu/users/ECLIPSEteam/"
-    },
-    {
-        "role": "admin",
-        "name": "poyomannnnn",
-        "link": "https://scratch.mit.edu/users/poyomannnnn/"
-    },
-    {
-        "role": "helper",
-        "name": "Hypersonic_Time",
-        "link": "https://scratch.mit.edu/users/hypersonic_time/"
-    },
-    {
-        "role": "helper",
-        "name": "Util",
-        "link": "https://www.youtube.com/@youtil_tungtung"
-    },
-    {
-        "role": "helper",
-        "name": "wSellout",
-        "link": ""
-    },
-    {
-        "role": "helper",
-        "name": "AstroGuy",
-        "link": "https://www.youtube.com/@astroguy7456"
-    },
-    {
-        "role": "helper",
-        "name": "Zod",
-        "link": ""
-    },
-    {
-        "role": "helper",
-        "name": "jsgoofy",
-        "link": ""
-    },
-    {
-        "role": "helper",
-        "name": "PlayerEpic86",
-        "link": "https://scratch.mit.edu/users/ECLIPSEteam"
-    },
-    {
-        "role": "helper",
-        "name": "Wallyt12",
-        "link": "https://www.youtube.com/@wallyt_games7420"
-    },
-    {
-        "role": "helper",
-        "name": "JustAnUnknown",
-        "link": "https://www.youtube.com/@JustAnUnknown231"
-    },
-    {
-        "role": "helper",
-        "name": "evnado",
-        "link": "https://www.youtube.com/@evnad0"
-    },
-    {
-        "role": "helper",
-        "name": "soapie",
-        "link": ""
-    },
-    {
-        "role": "helper",
-        "name": "thequickbrownfox",
-        "link": "https://www.youtube.com/@thequickbrownfoxgd"
-    },
-    {
-        "role": "dev",
-        "name": "Aelzfr",
-        "link": "https://www.youtube.com/@aelzfr"
-    },
-    {
-        "role": "dev",
-        "name": "SnailMusic",
-        "link": "https://dlol.neocities.org"
-    }
+  {
+    "role": "owner",
+    "name": "Owner placeholder",
+    "link": ""
+  },
+  {
+    "role": "admin",
+    "name": "Admin placeholder",
+    "link": ""
+  },
+  {
+    "role": "helper",
+    "name": "Helper placeholder",
+    "link": ""
+  },
+  {
+    "role": "dev",
+    "name": "Developer placeholder",
+    "link": ""
+  },
+  {
+    "role": "trial",
+    "name": "Trial moderator placeholder",
+    "link": ""
+  }
 ]

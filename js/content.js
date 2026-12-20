@@ -88,6 +88,11 @@ export async function fetchListPage(offset, limit = 500) {
   };
 }
 
+export async function fetchListCount() {
+  const paths = await getListPaths(getListFileName());
+  return paths.length;
+}
+
 export async function fetchList() {
   const listFileName = getListFileName();
   if (listCache.has(listFileName)) {
@@ -255,6 +260,20 @@ export async function fetchEditors() {
   } catch {
     return null;
   }
+}
+
+export async function fetchChangelog() {
+  const result = await fetch(`${dir}/_changelog.json`);
+  if (!result.ok) {
+    throw new Error(`Request failed with status ${result.status}.`);
+  }
+
+  const changelog = await result.json();
+  if (!Array.isArray(changelog)) {
+    throw new Error("Changelog data is not an array.");
+  }
+
+  return changelog;
 }
 
 export async function fetchSwagger() {

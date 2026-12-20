@@ -14,6 +14,17 @@ export function getMedalIdFromUrl(url) {
 export function getRandomInt(max) {
   return Math.floor(Math.random() * max);
 }
+
+export function formatDate(date) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
+    if (!match) {
+        throw new Error(`Invalid date: ${date}`);
+    }
+
+    const [, year, month, day] = match;
+    return `${Number(month)}/${Number(day)}/${year}`;
+}
+
 export function getScratchPFP(username) {
     return "https://uploads.scratch.mit.edu/get_image/user/111315218_90x90.png?v=";
     let b = getAPI(username);

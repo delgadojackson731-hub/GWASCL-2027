@@ -1,49 +1,59 @@
-import { fetchLeaderboard } from '../content.js';
-import { localize } from '../util.js';
-
-import Spinner from '../components/Spinner.js';
+import { fetchChangelog } from '../content.js';
+import { formatDate } from '../util.js';
 
 export default {
-    components: {
-        Spinner,
-    },
     data: () => ({
-        leaderboard: [],
         loading: true,
-        selected: 0,
-        err: [],
+        changelog: [],
+        error: null,
     }),
     template: `
-        <main v-if="loading">
-            <Spinner></Spinner>
-        </main>
-        <main v-else class="changelog-container">
-            <div class="changelog">
-					<p>
-						Deleted Kibo because why not lmao 16.11.2025
-					</p>
-					<p>
-						poopy poopy 03.12.2028
-					</p>
-					<p>
-						scratch deletes sgd 22.17.2096
-					</p>
+        <main class="changelog-container">
+            <p v-if="loading">Loading changelog...</p>
+            <p v-else-if="error">{{ error }}</p>
+            <div v-else class="changelog">
+                <section v-for="group in changelogByDate" :key="group.date">
+                    <h2>{{ formatDate(group.date) }} (Eastern Time)</h2>
+                    <p v-for="change in group.changes" :key="change.source + change.action + change.level">
+                        {{ formatChangelogChange(change) }}
+                    </p>
+                </section>
             </div>
         </main>
     `,
     computed: {
-        entry() {
-            return this.leaderboard[this.selected];
+        changelogByDate() {
+            const groups = new Map();
+            for (const change of this.changelog) {
+                if (!groups.has(change.date)) {
+                    groups.set(change.date, []);
+                }
+                groups.get(change.date).push(change);
+            }
+            return [...groups.entries()].map(([date, changes]) => ({ date, changes }));
         },
     },
     async mounted() {
-        const [leaderboard, err] = await fetchLeaderboard();
-        this.leaderboard = leaderboard;
-        this.err = err;
-        // Hide loading spinner
-        this.loading = false;
+        try {
+            this.changelog = await fetchChangelog();
+        } catch (error) {
+            console.error("Failed to load changelog.", error);
+            this.error = "Failed to load changelog.";
+        } finally {
+            this.loading = false;
+        }
     },
     methods: {
-        localize,
+        formatDate,
+        formatChangelogChange(change) {
+            if (change.action === "added") {
+                return `${change.level} was added at #${change.rank}`;
+            }
+            if (change.action === "removed") {
+                return `${change.level} was removed from #${change.rank}`;
+            }
+            const direction = change.to < change.from ? "moved up" : "moved down";
+            return `${change.level} ${direction} from #${change.from} to #${change.to}`;
+        },
     },
 };

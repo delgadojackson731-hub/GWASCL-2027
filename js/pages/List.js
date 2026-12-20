@@ -1,7 +1,7 @@
 import { store } from "../main.js";
-import { embed, getEngineSelect, doStuff, getThumbnailImage, incVisits, getYoutubeIdFromUrl, getLevelThumbnail, listLevelNameFilter, getFpsSelect } from "../util.js";
+import { embed, formatDate, getEngineSelect, doStuff, getThumbnailImage, incVisits, getYoutubeIdFromUrl, getLevelThumbnail, listLevelNameFilter, getFpsSelect } from "../util.js";
 import { score } from "../score.js";
-import { fetchEditors, fetchListPage, getSpamMethods } from "../content.js";
+import { fetchChangelog, fetchEditors, fetchListPage, getSpamMethods } from "../content.js";
 
 import Spinner from "../components/Spinner.js";
 import LevelAuthors from "../components/List/LevelAuthors.js";
@@ -104,7 +104,7 @@ export default {
                     </table>
                 </div>
                     <div v-else-if="selected == null" class="level" style="height: 100%; display: flex; justify-content: center; align-items: center; text-align: center;">
-                    <h2>Welcome to the Spam Challenge List!</h2>
+                    <h2>Welcome to RSCL v1.0!</h2>
                     <p>Click the levels on the left side to see information about them!</p>
                     <p>For more information about the submission rules check the right side!</p>
                     <button class="btn" @click="selectRandomLevel()">
@@ -144,35 +144,23 @@ export default {
                          <button class="btn" type="button" @click="applyFilters()">Filter</button>
                 </div>
             </form>
-                    <a class="nav__icon" href="https://discord.gg/qAaaDRQkJm">
+                    <a class="nav__icon" href="https://discord.gg/NC7TGhktCJ">
                         <img src="../assets/discord.svg" alt="Discord Logo" />
                     </a>
                     <p>
-                    	<a href="https://discord.gg/qAaaDRQkJm">
-                        	join our discord please
+                        <a href="https://discord.gg/NC7TGhktCJ">
+                            join our discord please
                         </a>
                     </p>
 					<h2>Changelog</h2>
-
-			<!-- new guide -->
-
-			<!-- add level: <p class="cl">- <clw>name</clw> has been placed at <clw>#</clw>, above <clw>name</clw> and below <clw>name</clw></p> -->
-			<!-- raise level: <p class="cl">- <clw>name</clw> has been raised from <clw>#</clw> to <clw>#</clw>, above <clw>name</clw> and below <clw>name</clw></p> -->
-			<!-- lower level: <p class="cl">- <clw>name</clw> has been lowered from <clw>#</clw> to <clw>#</clw>, above <clw>name</clw> and below <clw>name</clw></p> -->
-			<!-- swap levels: <p class="cl">- <clw>name</clw> and <clw>name</clw> have been swapped, with <clw>name</clw> now sitting above at <clw>#</clw></p> -->
-			<!-- delete level: <p class="cl">- <clw>name</clw> have been removed</p> --> 
-
-                    <main style="display: flex; flex-direction: column; align-items: left; gap: 24px; text-align: left; overflow: hidden; overflow-y: auto; max-height: 300px; width: 700px; border: 3px solid var(--color-primary); border-radius: 5px;">
-            			<div style="display: flex; flex-direction: column; align-items: left; gap: 24px; overflow: visible; margin-left: 10px; margin-top: 12px">
-                            <h2>7/5/26</h2>
-                            <p class="cl">- <clw>The Immortal Tink (Ludwig)</clw> has been placed at <clw>#1</clw></p>
-                            <p class="cl">- <clw>hurtful level b</clw> has been placed at <clw>#7</clw></p>
-                            <p class="cl">- <clw>The Emerald Tink (Ludwig)</clw> has been placed at <clw>#12</clw></p>
-                            <p class="cl">- <clw>Hellcat Tutorial III</clw> has been placed at <clw>#21</clw></p>
-                             <p class="cl">- <clw>Unnerfed The Big Christmas</clw> has been placed at <clw>#36</clw></p>
-							<p class="cl">hello changelog!</p>
-				</div>
-        			</main>
+					<main style="display: flex; flex-direction: column; align-items: left; gap: 24px; text-align: left; overflow: hidden; overflow-y: auto; max-height: 300px; width: 700px; border: 3px solid var(--color-primary); border-radius: 5px;">
+					    <div v-for="group in changelogByDate" :key="group.date" style="display: flex; flex-direction: column; align-items: left; gap: 12px; overflow: visible; margin-left: 10px; margin-top: 12px">
+					        <h2>{{ formatDate(group.date) }} (Eastern Time)</h2>
+					        <p v-for="change in group.changes" :key="change.source + change.action + change.level" class="cl">
+					            - {{ formatChangelogChange(change) }}
+					        </p>
+					    </div>
+					</main>
                 </div>
             </div>
             <div class="meta-container">
@@ -245,6 +233,7 @@ export default {
         ii: 0,
         blt: 0,
         errors: [],
+        changelog: [],
         roleIconMap,
         store,
     }),
@@ -348,6 +337,16 @@ export default {
 
     return filtered;
 },
+        changelogByDate() {
+            const groups = new Map();
+            for (const change of this.changelog) {
+                if (!groups.has(change.date)) {
+                    groups.set(change.date, []);
+                }
+                groups.get(change.date).push(change);
+            }
+            return [...groups.entries()].map(([date, changes]) => ({ date, changes }));
+        },
 		originalPacksWithIndex() {
             console.error(this.packs);
             return this.packs;
@@ -407,6 +406,12 @@ export default {
             );
             if (!this.editors) {
                 this.errors.push("Failed to load list editors.");
+            }
+            try {
+                this.changelog = await fetchChangelog();
+            } catch (error) {
+                console.error("Failed to load changelog.", error);
+                this.errors.push("Failed to load changelog.");
             }
 
             const selectedRank = Number(
@@ -481,6 +486,17 @@ export default {
         score,
         getLevelThumbnail,
         getThumbnailImage,
+        formatDate,
         listLevelNameFilter,
+        formatChangelogChange(change) {
+            if (change.action === "added") {
+                return `${change.level} was added at #${change.rank}`;
+            }
+            if (change.action === "removed") {
+                return `${change.level} was removed from #${change.rank}`;
+            }
+            const direction = change.to < change.from ? "moved up" : "moved down";
+            return `${change.level} ${direction} from #${change.from} to #${change.to}`;
+        },
     },
 };
