@@ -8,5 +8,11 @@
     "percentToQualify": "100",
     "password": "Alternating/CBF",
     "records": [
+                                        {
+        "user": "Angopr",
+        "link": "https://youtu.be/bqxE-TmbPbs?is=qJ-taPVo77iFPNIp",
+        "hz": "CBF",
+        "percent": 100
+        }
     ]
 }
